@@ -1,5 +1,5 @@
 ﻿// FrischFach Offline Service Worker (Network-First mit Offline-Fallback)
-const CACHE_NAME = 'frischfach-v1';
+const CACHE_NAME = 'frischfach-v2';
 const ASSETS = [
   './',
   './index.html',

@@ -58,70 +58,13 @@
   }
 
   // =========================================================================
-  // Beispieldaten (Demo-Startzustand)
+  // Leerer Startzustand (für neue Nutzer — bestehende Daten bleiben unberührt)
   // =========================================================================
-  function createDemoState() {
-    const makePantry = (catalogKey, qty, unitOverride, locationOverride, expiryDays) => {
-      const cat = DATA.CATALOG.find((c) => c.key === catalogKey);
-      return {
-        id: uid('p'),
-        key: cat.key,
-        name: cat.name,
-        icon: cat.icon,
-        qty: qty ?? cat.defaultQty,
-        unit: unitOverride ?? cat.unit,
-        location: locationOverride ?? cat.location,
-        category: cat.category,
-        expiry: expiryDays !== undefined ? offsetDateISO(expiryDays) : '',
-        addedAt: Date.now()
-      };
-    };
-
-    const makeShop = (catalogKey, qty, unitOverride, recipeHint) => {
-      const cat = DATA.CATALOG.find((c) => c.key === catalogKey);
-      return {
-        id: uid('s'),
-        key: cat.key,
-        name: cat.name,
-        icon: cat.icon,
-        qty: qty ?? cat.defaultQty,
-        unit: unitOverride ?? cat.unit,
-        location: cat.location,
-        category: cat.category,
-        recipeHint: recipeHint || '',
-        checked: false,
-        movedToPantryId: null,
-        movedQtyAdded: 0,
-        movedWasCreated: false,
-        movedLocation: null,
-        createdAt: Date.now()
-      };
-    };
-
+  function createEmptyState() {
     return {
-      pantry: [
-        makePantry('eier', 6, 'Stk', 'kuehlschrank', 9),
-        makePantry('milch', 1, 'L', 'kuehlschrank', 2),
-        makePantry('butter', 200, 'g', 'kuehlschrank', 14),
-        makePantry('kaese', 150, 'g', 'kuehlschrank', 6),
-        makePantry('tomaten', 4, 'Stk', 'kuehlschrank', 2),
-        makePantry('paprika', 2, 'Stk', 'kuehlschrank', 4),
-        makePantry('zwiebeln', 3, 'Stk', 'vorratskammer'),
-        makePantry('knoblauch', 1, 'Stk', 'vorratskammer'),
-        makePantry('nudeln', 500, 'g', 'vorratskammer'),
-        makePantry('dosentomaten', 2, 'Dose', 'vorratskammer'),
-        makePantry('kartoffeln', 1, 'kg', 'vorratskammer'),
-        makePantry('mehl', 500, 'g', 'vorratskammer'),
-        makePantry('erbsen', 400, 'g', 'gefrierfach'),
-        makePantry('olivenoel', 500, 'ml', 'gewuerze'),
-        makePantry('zucker', 500, 'g', 'gewuerze')
-      ],
-      shopping: [
-        makeShop('feta', 200, 'g', 'Würzige Shakshuka'),
-        makeShop('parmesan', 150, 'g', 'Cremige Tomaten-Knoblauch-Pasta'),
-        makeShop('basilikum', 1, 'Bund', 'Cremige Tomaten-Knoblauch-Pasta'),
-        makeShop('mozzarella', 1, 'Packung', 'Knuspriger Caprese-Ofentoast')
-      ],
+      schemaVersion: 1,
+      pantry: [],
+      shopping: [],
       customRecipes: [],
       settings: {
         autoTransfer: true,
@@ -131,7 +74,7 @@
   }
 
   // =========================================================================
-  // Zustand & Persistenz
+  // Zustand & Persistenz (Update-sicher: bestehende Nutzerdaten nie überschreiben)
   // =========================================================================
   let state = loadState();
   let ui = {
@@ -146,29 +89,52 @@
     highlightedPantryIds: new Set()
   };
 
+  function normalizeLoadedState(parsed) {
+    const defaults = createEmptyState();
+    if (!parsed || typeof parsed !== 'object') return defaults;
+    return {
+      ...defaults,
+      ...parsed,
+      schemaVersion: parsed.schemaVersion || 1,
+      pantry: Array.isArray(parsed.pantry) ? parsed.pantry : [],
+      shopping: Array.isArray(parsed.shopping) ? parsed.shopping : [],
+      customRecipes: Array.isArray(parsed.customRecipes) ? parsed.customRecipes : [],
+      settings: {
+        ...defaults.settings,
+        ...(parsed.settings && typeof parsed.settings === 'object' ? parsed.settings : {}),
+        autoTransfer: parsed.settings?.autoTransfer !== false,
+        expiringFirst: parsed.settings?.expiringFirst !== false
+      }
+    };
+  }
+
   function loadState() {
+    let raw = null;
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        if (parsed && Array.isArray(parsed.pantry) && Array.isArray(parsed.shopping)) {
-          return {
-            pantry: parsed.pantry,
-            shopping: parsed.shopping,
-            customRecipes: Array.isArray(parsed.customRecipes) ? parsed.customRecipes : [],
-            settings: {
-              autoTransfer: parsed.settings?.autoTransfer !== false,
-              expiringFirst: parsed.settings?.expiringFirst !== false
-            }
-          };
-        }
+      raw = localStorage.getItem(STORAGE_KEY);
+    } catch (err) {
+      console.warn('localStorage nicht verfügbar:', err);
+      return createEmptyState();
+    }
+
+    if (!raw) {
+      return createEmptyState();
+    }
+
+    try {
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        return normalizeLoadedState(parsed);
       }
     } catch (err) {
-      console.warn('Konnte gespeicherten Zustand nicht laden:', err);
+      console.warn('Konnte gespeicherten Zustand nicht parsen; erstelle Sicherungskopie:', err);
+      try {
+        localStorage.setItem(`${STORAGE_KEY}_backup_${Date.now()}`, raw);
+      } catch {
+        // Ignorieren, falls Speicher voll ist
+      }
     }
-    const demo = createDemoState();
-    saveState(demo);
-    return demo;
+    return createEmptyState();
   }
 
   function saveState(nextState = state) {
@@ -1888,14 +1854,6 @@
       };
       reader.readAsText(file);
       e.target.value = '';
-    });
-
-    document.getElementById('btn-load-demo').addEventListener('click', () => {
-      state = createDemoState();
-      saveState();
-      closeSettings();
-      renderAll();
-      showToast('✨ Beispieldaten wurden geladen.');
     });
 
     document.getElementById('btn-clear-all').addEventListener('click', () => {
