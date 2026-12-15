@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F8F5EF" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="FrischFach" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <title>FrischFach — Kühlschrank, Rezepte & Einkaufsliste</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand" role="banner">
+          <div class="brand-mark" aria-hidden="true">🥬</div>
+          <div class="brand-text">
+            <span class="brand-name">FrischFach</span>
+            <span class="brand-tagline">Vorrat · Rezepte · Einkauf</span>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Hauptnavigation">
+          <button class="nav-tab active" data-tab="pantry" id="nav-pantry" type="button">
+            <span class="nav-icon">🧊</span>
+            <span>Mein Vorrat</span>
+            <span class="nav-badge" id="badge-pantry">0</span>
+          </button>
+          <button class="nav-tab" data-tab="recipes" id="nav-recipes" type="button">
+            <span class="nav-icon">🍳</span>
+            <span>Rezepte</span>
+            <span class="nav-badge nav-badge-green" id="badge-recipes">0</span>
+          </button>
+          <button class="nav-tab" data-tab="shopping" id="nav-shopping" type="button">
+            <span class="nav-icon">🛒</span>
+            <span>Einkaufsliste</span>
+            <span class="nav-badge nav-badge-accent" id="badge-shopping">0</span>
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="icon-btn" id="btn-open-settings" type="button" title="Einstellungen & Daten" aria-label="Einstellungen & Daten">
+            ⚙️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+      <!-- ==================== TAB 1: MEIN VORRAT ==================== -->
+      <section class="view-section active" id="view-pantry" aria-label="Mein Vorrat">
+        <div class="section-hero">
+          <div>
+            <h1>Was ist da?</h1>
+            <p class="subtitle">Pflege deinen Kühlschrank, dein Gefrierfach und deine Vorratskammer — die Rezeptvorschläge passen sich live an.</p>
+          </div>
+          <div class="hero-stats" id="pantry-stats"></div>
+        </div>
+
+        <!-- Quick-Add Form Card -->
+        <div class="card add-card">
+          <form id="pantry-add-form" class="add-form" autocomplete="off">
+            <div class="field-group field-name">
+              <label for="pantry-name">Produkt hinzufügen</label>
+              <div class="autocomplete-wrap">
+                <input
+                  type="text"
+                  id="pantry-name"
+                  placeholder="z. B. Tomaten, Eier, Nudeln, Mozzarella..."
+                  required
+                />
+                <div class="autocomplete-list hidden" id="pantry-autocomplete" role="listbox"></div>
+              </div>
+            </div>
+
+            <div class="field-group field-qty">
+              <label for="pantry-qty">Menge</label>
+              <input type="number" id="pantry-qty" value="1" min="0.1" step="any" />
+            </div>
+
+            <div class="field-group field-unit">
+              <label for="pantry-unit">Einheit</label>
+              <select id="pantry-unit"></select>
+            </div>
+
+            <div class="field-group field-location">
+              <label for="pantry-location">Lagerort</label>
+              <select id="pantry-location"></select>
+            </div>
+
+            <div class="field-group field-expiry">
+              <label for="pantry-expiry">MHD <span class="label-opt">(optional)</span></label>
+              <input type="date" id="pantry-expiry" />
+            </div>
+
+            <div class="field-group field-submit">
+              <button type="submit" class="btn btn-primary" id="btn-add-pantry">
+                + Einräumen
+              </button>
+            </div>
+          </form>
+
+          <!-- Quick Staples Bar -->
+          <div class="quick-staples-bar">
+            <span class="quick-staples-label">Schnell-Basics:</span>
+            <div class="quick-staples-chips" id="quick-staples-chips"></div>
+          </div>
+        </div>
+
+        <!-- Filter & Search Bar -->
+        <div class="toolbar">
+          <div class="filter-pills" id="pantry-location-filters">
+            <button class="pill active" data-location="all" type="button">Alle Orte</button>
+            <button class="pill" data-location="kuehlschrank" type="button">🧊 Kühlschrank</button>
+            <button class="pill" data-location="gefrierfach" type="button">❄️ Gefrierfach</button>
+            <button class="pill" data-location="vorratskammer" type="button">🥫 Vorratskammer</button>
+            <button class="pill" data-location="gewuerze" type="button">🌿 Gewürze & Basics</button>
+          </div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="pantry-search" placeholder="Im Vorrat suchen..." />
+          </div>
+        </div>
+
+        <!-- Inventory List -->
+        <div id="pantry-list-container" class="pantry-groups"></div>
+      </section>
+
+      <!-- ==================== TAB 2: REZEPTE ==================== -->
+      <section class="view-section" id="view-recipes" aria-label="Rezeptvorschläge">
+        <div class="section-hero">
+          <div>
+            <h1>Rezeptvorschläge für deinen Vorrat</h1>
+            <p class="subtitle">Sortiert nach deinen vorhandenen Zutaten — fehlende Produkte kannst du mit einem Klick auf die Einkaufsliste setzen.</p>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-secondary" id="btn-new-recipe" type="button">+ Eigenes Rezept</button>
+          </div>
+        </div>
+
+        <!-- Recipe Filters -->
+        <div class="toolbar toolbar-recipes">
+          <div class="filter-pills" id="recipe-filters">
+            <button class="pill active" data-filter="all" type="button">Alle Rezepte</button>
+            <button class="pill" data-filter="ready" type="button">✅ Sofort kochbar</button>
+            <button class="pill" data-filter="almost" type="button">⚡ Max. 2 fehlen</button>
+            <button class="pill" data-filter="vegetarisch" type="button">🥗 Vegetarisch</button>
+            <button class="pill" data-filter="vegan" type="button">🌱 Vegan</button>
+            <button class="pill" data-filter="schnell" type="button">⏱️ ≤ 20 Min.</button>
+          </div>
+          <div class="toolbar-right">
+            <label class="toggle-chip" title="Rezepte mit bald ablaufenden Zutaten nach oben sortieren">
+              <input type="checkbox" id="toggle-expiring-first" checked />
+              <span>⏰ Bald ablaufend zuerst</span>
+            </label>
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">🔍</span>
+              <input type="search" id="recipe-search" placeholder="Rezept oder Zutat suchen..." />
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe Grid -->
+        <div id="recipes-container" class="recipes-sections"></div>
+      </section>
+
+      <!-- ==================== TAB 3: EINKAUFSLISTE ==================== -->
+      <section class="view-section" id="view-shopping" aria-label="Einkaufsliste">
+        <div class="section-hero">
+          <div>
+            <h1>Einkaufsliste</h1>
+            <p class="subtitle">Hake eingekaufte Produkte ab — sie landen automatisch am passenden Platz in deinem Vorrat.</p>
+          </div>
+          <div class="auto-transfer-banner" id="auto-transfer-indicator">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <label class="auto-transfer-toggle">
+              <input type="checkbox" id="toggle-auto-transfer" checked />
+              <span><strong>Auto-Einräumen aktiv:</strong> Abgehakt → landet direkt im Kühlschrank / Vorrat</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Add Shopping Item Card -->
+        <div class="card add-card">
+          <form id="shopping-add-form" class="add-form shopping-form" autocomplete="off">
+            <div class="field-group field-name">
+              <label for="shopping-name">Auf die Einkaufsliste</label>
+              <div class="autocomplete-wrap">
+                <input
+                  type="text"
+                  id="shopping-name"
+                  placeholder="z. B. Avocado, Milch, Parmesan..."
+                  required
+                />
+                <div class="autocomplete-list hidden" id="shopping-autocomplete" role="listbox"></div>
+              </div>
+            </div>
+
+            <div class="field-group field-qty">
+              <label for="shopping-qty">Menge</label>
+              <input type="number" id="shopping-qty" value="1" min="0.1" step="any" />
+            </div>
+
+            <div class="field-group field-unit">
+              <label for="shopping-unit">Einheit</label>
+              <select id="shopping-unit"></select>
+            </div>
+
+            <div class="field-group field-location">
+              <label for="shopping-location">Ziel-Lagerort beim Abhaken</label>
+              <select id="shopping-location"></select>
+            </div>
+
+            <div class="field-group field-submit">
+              <button type="submit" class="btn btn-accent" id="btn-add-shopping">
+                + Hinzufügen
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Shopping Actions Bar -->
+        <div class="shopping-toolbar" id="shopping-toolbar">
+          <div class="shopping-summary" id="shopping-summary"></div>
+          <div class="shopping-actions">
+            <button class="btn btn-soft-green btn-sm" id="btn-check-all" type="button">
+              ✓ Alle abhaken & einräumen
+            </button>
+            <button class="btn btn-ghost btn-sm" id="btn-clear-completed" type="button">
+              Erledigte ausblenden
+            </button>
+          </div>
+        </div>
+
+        <!-- Open Shopping Items -->
+        <div id="shopping-open-container" class="shopping-list-wrap"></div>
+
+        <!-- Completed / Auto-Moved Items -->
+        <div id="shopping-done-container" class="shopping-done-wrap"></div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <button class="mobile-tab active" data-tab="pantry" type="button">
+        <span>🧊</span>
+        <small>Vorrat</small>
+      </button>
+      <button class="mobile-tab" data-tab="recipes" type="button">
+        <span>🍳</span>
+        <small>Rezepte</small>
+      </button>
+      <button class="mobile-tab" data-tab="shopping" type="button">
+        <span>🛒</span>
+        <small>Einkauf</small>
+        <span class="mobile-dot hidden" id="mobile-shopping-dot"></span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================== MODAL: REZEPT-DETAILS ==================== -->
+  <div class="modal-backdrop hidden" id="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="recipe-modal-title">
+    <div class="modal-card modal-lg">
+      <div class="recipe-modal-hero" id="recipe-modal-hero">
+        <button class="modal-close modal-close-light" id="btn-close-recipe-modal" type="button" aria-label="Schließen">✕</button>
+        <div class="recipe-modal-hero-inner">
+          <span class="recipe-modal-emoji" id="recipe-modal-emoji"></span>
+          <div>
+            <div class="recipe-modal-tags" id="recipe-modal-tags"></div>
+            <h2 id="recipe-modal-title"></h2>
+            <p id="recipe-modal-subtitle"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-body recipe-modal-body">
+        <div class="recipe-meta-strip">
+          <div class="meta-item">⏱️ <strong id="recipe-modal-time"></strong></div>
+          <div class="meta-item">📊 <strong id="recipe-modal-difficulty"></strong></div>
+          <div class="meta-item servings-control">
+            <span>🍽️ Portionen:</span>
+            <button type="button" class="qty-btn" id="btn-servings-minus" aria-label="Weniger Portionen">−</button>
+            <strong id="recipe-modal-servings">2</strong>
+            <button type="button" class="qty-btn" id="btn-servings-plus" aria-label="Mehr Portionen">+</button>
+          </div>
+        </div>
+
+        <div class="recipe-detail-grid">
+          <div class="recipe-ingredients-col">
+            <div class="col-head">
+              <h3>Zutaten</h3>
+              <span class="match-pill" id="recipe-modal-match"></span>
+            </div>
+            <ul class="recipe-ingredients-list" id="recipe-modal-ingredients"></ul>
+            <div class="recipe-ingredient-actions" id="recipe-modal-missing-action"></div>
+          </div>
+
+          <div class="recipe-steps-col">
+            <div class="col-head">
+              <h3>Zubereitung</h3>
+              <span class="hint-text">Schritte abhakbar</span>
+            </div>
+            <ol class="recipe-steps-list" id="recipe-modal-steps"></ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-ghost" id="btn-delete-custom-recipe" type="button" style="display:none;color:#b91c1c;">Rezept löschen</button>
+        <div class="modal-footer-right">
+          <button class="btn btn-secondary" id="btn-mark-cooked" type="button">🍽️ Als gekocht markieren</button>
+          <button class="btn btn-primary" id="btn-close-recipe-footer" type="button">Fertig</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: VORRAT BEARBEITEN ==================== -->
+  <div class="modal-backdrop hidden" id="edit-pantry-modal" role="dialog" aria-modal="true" aria-labelledby="edit-pantry-title">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h2 id="edit-pantry-title">Produkt bearbeiten</h2>
+        <button class="modal-close" id="btn-close-edit-pantry" type="button" aria-label="Schließen">✕</button>
+      </div>
+      <form id="edit-pantry-form" class="modal-body stack-form">
+        <input type="hidden" id="edit-pantry-id" />
+        <div class="field-group">
+          <label for="edit-pantry-name">Produktname</label>
+          <input type="text" id="edit-pantry-name" required />
+        </div>
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="edit-pantry-qty">Menge</label>
+            <input type="number" id="edit-pantry-qty" min="0.1" step="any" required />
+          </div>
+          <div class="field-group">
+            <label for="edit-pantry-unit">Einheit</label>
+            <select id="edit-pantry-unit"></select>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="edit-pantry-location">Lagerort</label>
+            <select id="edit-pantry-location"></select>
+          </div>
+          <div class="field-group">
+            <label for="edit-pantry-category">Kategorie</label>
+            <select id="edit-pantry-category"></select>
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="edit-pantry-expiry">Haltbarkeitsdatum (optional)</label>
+          <input type="date" id="edit-pantry-expiry" />
+        </div>
+        <div class="modal-footer-inline">
+          <button type="button" class="btn btn-ghost" id="btn-cancel-edit-pantry">Abbrechen</button>
+          <button type="submit" class="btn btn-primary">Speichern</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: EIGENES REZEPT ==================== -->
+  <div class="modal-backdrop hidden" id="new-recipe-modal" role="dialog" aria-modal="true" aria-labelledby="new-recipe-title">
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <h2 id="new-recipe-title">Eigenes Rezept hinzufügen</h2>
+        <button class="modal-close" id="btn-close-new-recipe" type="button" aria-label="Schließen">✕</button>
+      </div>
+      <form id="new-recipe-form" class="modal-body stack-form">
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="nr-title">Rezeptname</label>
+            <input type="text" id="nr-title" placeholder="z. B. Omas Kartoffelsuppe" required />
+          </div>
+          <div class="field-group">
+            <label for="nr-emoji">Icon / Emoji</label>
+            <input type="text" id="nr-emoji" value="🍲" maxlength="4" />
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="nr-subtitle">Kurzbeschreibung</label>
+          <input type="text" id="nr-subtitle" placeholder="z. B. Cremig, wärmend und schnell gekocht" />
+        </div>
+        <div class="form-row-3">
+          <div class="field-group">
+            <label for="nr-time">Zeit (Min.)</label>
+            <input type="number" id="nr-time" value="25" min="1" required />
+          </div>
+          <div class="field-group">
+            <label for="nr-servings">Portionen</label>
+            <input type="number" id="nr-servings" value="2" min="1" required />
+          </div>
+          <div class="field-group">
+            <label for="nr-tag">Ernährung</label>
+            <select id="nr-tag">
+              <option value="Herzhaft">Herzhaft</option>
+              <option value="Vegetarisch">Vegetarisch</option>
+              <option value="Vegan">Vegan</option>
+              <option value="Süß">Süß</option>
+              <option value="Frühstück">Frühstück</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="nr-ingredients">Zutaten <span class="label-opt">(eine pro Zeile, z. B. „500 g Kartoffeln“ oder „2 Stk Karotten“)</span></label>
+          <textarea id="nr-ingredients" rows="5" placeholder="500 g Kartoffeln&#10;2 Stk Karotten&#10;1 Stk Zwiebeln&#10;500 ml Gemüsebrühe" required></textarea>
+        </div>
+        <div class="field-group">
+          <label for="nr-steps">Zubereitungsschritte <span class="label-opt">(ein Schritt pro Zeile)</span></label>
+          <textarea id="nr-steps" rows="4" placeholder="Gemüse schälen und würfeln.&#10;In Brühe 20 Minuten weich kochen.&#10;Cremig pürieren und abschmecken." required></textarea>
+        </div>
+        <div class="modal-footer-inline">
+          <button type="button" class="btn btn-ghost" id="btn-cancel-new-recipe">Abbrechen</button>
+          <button type="submit" class="btn btn-primary">Rezept speichern</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: EINSTELLUNGEN & DATEN ==================== -->
+  <div class="modal-backdrop hidden" id="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h2 id="settings-title">Einstellungen & Daten</h2>
+        <button class="modal-close" id="btn-close-settings" type="button" aria-label="Schließen">✕</button>
+      </div>
+      <div class="modal-body stack-form">
+        <p class="muted-note">Alle deine Vorräte, eigenen Rezepte und Einkaufslisten werden automatisch lokal in deinem Browser gespeichert.</p>
+
+        <div class="settings-action-list">
+          <button type="button" class="btn btn-secondary btn-full" id="btn-export-data">
+            💾 Backup als JSON exportieren
+          </button>
+          <label class="btn btn-secondary btn-full file-btn-label">
+            📂 Backup aus JSON importieren
+            <input type="file" id="input-import-data" accept="application/json" hidden />
+          </label>
+          <button type="button" class="btn btn-soft-green btn-full" id="btn-load-demo">
+            ✨ Beispieldaten neu laden
+          </button>
+          <button type="button" class="btn btn-danger-soft btn-full" id="btn-clear-all">
+            🗑️ Vorrat & Einkaufsliste komplett leeren
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script src="ingredients.js"></script>
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
+
