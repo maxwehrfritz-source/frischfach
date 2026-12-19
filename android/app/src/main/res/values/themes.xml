@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FrischFach" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#245943</item>
+        <item name="colorPrimaryDark">#F8F5EF</item>
+        <item name="colorAccent">#D96B43</item>
+        <item name="android:windowBackground">#F8F5EF</item>
+        <item name="android:statusBarColor">#F8F5EF</item>
+        <item name="android:navigationBarColor">#F8F5EF</item>
+    </style>
+</resources>

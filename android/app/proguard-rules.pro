@@ -1,0 +1,1 @@
+# FrischFach ProGuard rules

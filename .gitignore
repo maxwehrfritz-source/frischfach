@@ -1,0 +1,18 @@
+# Persönliche Backups niemals versehentlich committen
+*backup*.json
+frischfach-backup-*.json
+
+# Betriebssystem & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Android Build-Artefakte
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/www/
+dist/
+*.apk

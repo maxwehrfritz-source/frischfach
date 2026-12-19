@@ -45,6 +45,12 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'quark', name: 'Quark / Skyr', icon: '🥣', location: 'kuehlschrank', category: 'milch', defaultQty: 250, unit: 'g', aliases: ['quark', 'magerquark', 'speisequark', 'skyr', 'topfen'] },
   { key: 'buttermilch', name: 'Buttermilch / Kefir', icon: '🥛', location: 'kuehlschrank', category: 'milch', defaultQty: 500, unit: 'ml', aliases: ['buttermilch', 'kefir', 'ayran'] },
   { key: 'hefe', name: 'Hefe (frisch / trocken)', icon: '🍞', location: 'kuehlschrank', category: 'milch', defaultQty: 1, unit: 'Packung', aliases: ['hefe', 'frische hefe', 'trockenhefe', 'hefewürfel'] },
+  { key: 'koerniger_frischkaese', name: 'Körniger Frischkäse', icon: '🥣', location: 'kuehlschrank', category: 'milch', defaultQty: 200, unit: 'g', aliases: ['körniger frischkäse', 'koerniger frischkaese', 'hüttenkäse', 'huettenkaese', 'cottage cheese'] },
+  { key: 'gorgonzola', name: 'Gorgonzola / Blauschimmelkäse', icon: '🧀', location: 'kuehlschrank', category: 'milch', defaultQty: 150, unit: 'g', aliases: ['gorgonzola', 'blauschimmelkäse', 'roquefort', 'danablu'] },
+  { key: 'raclettekaese', name: 'Raclettekäse / Gruyère', icon: '🧀', location: 'kuehlschrank', category: 'milch', defaultQty: 200, unit: 'g', aliases: ['raclettekäse', 'raclettekaese', 'gruyère', 'gruyere', 'appenzeller', 'fonduekäse'] },
+  { key: 'paneer', name: 'Paneer (indischer Käse)', icon: '🧀', location: 'kuehlschrank', category: 'milch', defaultQty: 200, unit: 'g', aliases: ['paneer', 'panir'] },
+  { key: 'kondensmilch', name: 'Kondensmilch', icon: '🥫', location: 'vorratskammer', category: 'milch', defaultQty: 1, unit: 'Dose', aliases: ['kondensmilch', 'gezuckerte kondensmilch', 'kaffeesahne'] },
+  { key: 'ghee', name: 'Ghee / Butterschmalz', icon: '🧈', location: 'kuehlschrank', category: 'milch', defaultQty: 250, unit: 'g', aliases: ['ghee', 'butterschmalz', 'geklärte butter'] },
 
   // =========================================================================
   // Gemüse
@@ -85,6 +91,16 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'chili', name: 'Chili (frisch)', icon: '🌶️', location: 'kuehlschrank', category: 'gemuese', defaultQty: 2, unit: 'Stk', aliases: ['chili', 'chilischote', 'chilischoten', 'peperoni', 'jalapeno', 'jalapenos'] },
   { key: 'ingwer', name: 'Ingwer', icon: '🫚', location: 'kuehlschrank', category: 'gemuese', defaultQty: 1, unit: 'Stk', aliases: ['ingwer', 'ingwerknolle'] },
   { key: 'avocado', name: 'Avocado', icon: '🥑', location: 'kuehlschrank', category: 'gemuese', defaultQty: 1, unit: 'Stk', aliases: ['avocado', 'avocados'] },
+  { key: 'pak_choi', name: 'Pak Choi', icon: '🥬', location: 'kuehlschrank', category: 'gemuese', defaultQty: 2, unit: 'Stk', aliases: ['pak choi', 'pakchoi', 'bok choy'] },
+  { key: 'mangold', name: 'Mangold', icon: '🥬', location: 'kuehlschrank', category: 'gemuese', defaultQty: 300, unit: 'g', aliases: ['mangold', 'stielmangold', 'blattmangold'] },
+  { key: 'gruenkohl', name: 'Grünkohl', icon: '🥬', location: 'kuehlschrank', category: 'gemuese', defaultQty: 500, unit: 'g', aliases: ['grünkohl', 'gruenkohl', 'braunkohl', 'kale'] },
+  { key: 'pastinake', name: 'Pastinake / Petersilienwurzel', icon: '🥕', location: 'kuehlschrank', category: 'gemuese', defaultQty: 400, unit: 'g', aliases: ['pastinake', 'pastinaken', 'petersilienwurzel', 'wurzelgemüse'] },
+  { key: 'sprossen', name: 'Mungobohnensprossen', icon: '🌱', location: 'kuehlschrank', category: 'gemuese', defaultQty: 150, unit: 'g', aliases: ['sprossen', 'mungobohnensprossen', 'sojasprossen', 'keimlinge'] },
+  { key: 'kresse', name: 'Gartenkresse', icon: '🌱', location: 'kuehlschrank', category: 'gemuese', defaultQty: 1, unit: 'Packung', aliases: ['kresse', 'gartenkresse', 'brunnenkresse'] },
+  { key: 'mais_kolben', name: 'Maiskolben', icon: '🌽', location: 'kuehlschrank', category: 'gemuese', defaultQty: 2, unit: 'Stk', aliases: ['maiskolben', 'mais kolben', 'grillmais'] },
+  { key: 'topinambur', name: 'Topinambur', icon: '🥔', location: 'kuehlschrank', category: 'gemuese', defaultQty: 400, unit: 'g', aliases: ['topinambur', 'erdbirne'] },
+  { key: 'steinpilze', name: 'Getrocknete Steinpilze', icon: '🍄', location: 'vorratskammer', category: 'gemuese', defaultQty: 50, unit: 'g', aliases: ['steinpilze', 'getrocknete pilze', 'getrocknete steinpilze', 'morcheln'] },
+  { key: 'roestzwiebeln', name: 'Röstzwiebeln', icon: '🧅', location: 'vorratskammer', category: 'sonstiges', defaultQty: 150, unit: 'g', aliases: ['röstzwiebeln', 'roestzwiebeln'] },
 
   // =========================================================================
   // Obst
@@ -103,6 +119,13 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'kiwi', name: 'Kiwi', icon: '🥝', location: 'kuehlschrank', category: 'gemuese', defaultQty: 3, unit: 'Stk', aliases: ['kiwi', 'kiwis'] },
   { key: 'granatapfel', name: 'Granatapfel', icon: '🍎', location: 'kuehlschrank', category: 'gemuese', defaultQty: 1, unit: 'Stk', aliases: ['granatapfel', 'granatapfelkerne'] },
   { key: 'rosinen', name: 'Rosinen / Trockenfrüchte', icon: '🍇', location: 'vorratskammer', category: 'gemuese', defaultQty: 200, unit: 'g', aliases: ['rosinen', 'sultaninen', 'cranberries', 'datteln', 'trockenfrüchte'] },
+  { key: 'wassermelone', name: 'Wassermelone', icon: '🍉', location: 'kuehlschrank', category: 'gemuese', defaultQty: 1, unit: 'Stk', aliases: ['wassermelone', 'wassermelonen'] },
+  { key: 'honigmelone', name: 'Honigmelone / Cantaloupe', icon: '🍈', location: 'kuehlschrank', category: 'gemuese', defaultQty: 1, unit: 'Stk', aliases: ['honigmelone', 'cantaloupe', 'galiamelone', 'zuckermelone'] },
+  { key: 'kirschen', name: 'Kirschen / Sauerkirschen', icon: '🍒', location: 'vorratskammer', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['kirschen', 'sauerkirschen', 'süßkirschen', 'schattenmorellen'] },
+  { key: 'pflaumen', name: 'Pflaumen / Zwetschgen', icon: '🫐', location: 'kuehlschrank', category: 'gemuese', defaultQty: 500, unit: 'g', aliases: ['pflaumen', 'pflaume', 'zwetschgen', 'mirabellen'] },
+  { key: 'rhabarber', name: 'Rhabarber', icon: '🌿', location: 'kuehlschrank', category: 'gemuese', defaultQty: 500, unit: 'g', aliases: ['rhabarber'] },
+  { key: 'feigen', name: 'Feigen', icon: '🫐', location: 'kuehlschrank', category: 'gemuese', defaultQty: 4, unit: 'Stk', aliases: ['feigen', 'feige', 'frische feigen'] },
+  { key: 'maracuja', name: 'Maracuja / Passionsfrucht', icon: '🥭', location: 'kuehlschrank', category: 'gemuese', defaultQty: 2, unit: 'Stk', aliases: ['maracuja', 'passionsfrucht', 'passionsfrüchte'] },
 
   // =========================================================================
   // Frische Kräuter
@@ -115,6 +138,10 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'minze', name: 'Minze', icon: '🌿', location: 'kuehlschrank', category: 'gewuerze', defaultQty: 1, unit: 'Bund', aliases: ['minze', 'pfefferminze', 'frische minze'] },
   { key: 'rosmarin', name: 'Rosmarin', icon: '🌿', location: 'kuehlschrank', category: 'gewuerze', defaultQty: 1, unit: 'Bund', aliases: ['rosmarin', 'rosmarinzweig'] },
   { key: 'thymian', name: 'Thymian', icon: '🌿', location: 'kuehlschrank', category: 'gewuerze', defaultQty: 1, unit: 'Bund', aliases: ['thymian', 'frischer thymian'] },
+  { key: 'salbei', name: 'Salbei', icon: '🌿', location: 'kuehlschrank', category: 'gewuerze', defaultQty: 1, unit: 'Bund', aliases: ['salbei', 'salbeiblätter'] },
+  { key: 'estragon', name: 'Estragon', icon: '🌿', location: 'kuehlschrank', category: 'gewuerze', defaultQty: 1, unit: 'Bund', aliases: ['estragon', 'kerbel'] },
+  { key: 'zitronengras', name: 'Zitronengras', icon: '🌿', location: 'kuehlschrank', category: 'gewuerze', defaultQty: 2, unit: 'Stk', aliases: ['zitronengras', 'lemongras'] },
+  { key: 'tk_kraeuter', name: 'TK-Kräutermischung', icon: '❄️', location: 'gefrierfach', category: 'gewuerze', defaultQty: 1, unit: 'Packung', aliases: ['tk-kräuter', 'tk kraeuter', '8-kräuter', 'kräutermischung'] },
 
   // =========================================================================
   // Fleisch, Fisch & Pflanzliche Proteine
@@ -135,6 +162,18 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'thunfisch', name: 'Thunfisch (Dose)', icon: '🐟', location: 'vorratskammer', category: 'konserven', defaultQty: 1, unit: 'Dose', aliases: ['thunfisch', 'thunfischdose'] },
   { key: 'tofu', name: 'Tofu', icon: '🧊', location: 'kuehlschrank', category: 'protein', defaultQty: 200, unit: 'g', aliases: ['tofu', 'räuchertofu', 'naturtofu', 'seidentofu', 'tempeh'] },
   { key: 'falafel', name: 'Falafel', icon: '🧆', location: 'kuehlschrank', category: 'protein', defaultQty: 200, unit: 'g', aliases: ['falafel', 'falafelbällchen'] },
+  { key: 'ente', name: 'Entenbrust / Ente', icon: '🍗', location: 'kuehlschrank', category: 'protein', defaultQty: 350, unit: 'g', aliases: ['ente', 'entenbrust', 'entenkeule'] },
+  { key: 'lamm', name: 'Lammfleisch', icon: '🥩', location: 'kuehlschrank', category: 'protein', defaultQty: 400, unit: 'g', aliases: ['lamm', 'lammfleisch', 'lammfilet', 'lammkeule', 'lammhack'] },
+  { key: 'kalb', name: 'Kalbfleisch', icon: '🥩', location: 'kuehlschrank', category: 'protein', defaultQty: 400, unit: 'g', aliases: ['kalb', 'kalbfleisch', 'kalbsschnitzel', 'kalbsgeschnetzeltes'] },
+  { key: 'gyros', name: 'Gyros (gewürzt)', icon: '🍖', location: 'kuehlschrank', category: 'protein', defaultQty: 400, unit: 'g', aliases: ['gyros', 'schweinegyros', 'hähnchengyros'] },
+  { key: 'fleischwurst', name: 'Fleischwurst / Lyoner', icon: '🌭', location: 'kuehlschrank', category: 'protein', defaultQty: 300, unit: 'g', aliases: ['fleischwurst', 'lyoner', 'mortadella', 'jagdwurst'] },
+  { key: 'weisswurst', name: 'Weißwurst', icon: '🌭', location: 'kuehlschrank', category: 'protein', defaultQty: 4, unit: 'Stk', aliases: ['weißwurst', 'weisswurst', 'weißwürste'] },
+  { key: 'hering', name: 'Matjes / Hering', icon: '🐟', location: 'kuehlschrank', category: 'protein', defaultQty: 250, unit: 'g', aliases: ['matjes', 'hering', 'heringsfilet', 'makrele'] },
+  { key: 'sardellen', name: 'Sardellen / Anchovis', icon: '🐟', location: 'kuehlschrank', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['sardellen', 'anchovis', 'sardellenfilets', 'sardinen'] },
+  { key: 'muscheln', name: 'Miesmuscheln / Vongole', icon: '🦪', location: 'gefrierfach', category: 'protein', defaultQty: 500, unit: 'g', aliases: ['muscheln', 'miesmuscheln', 'vongole', 'venusmuscheln'] },
+  { key: 'calamari', name: 'Tintenfisch / Calamari', icon: '🦑', location: 'gefrierfach', category: 'protein', defaultQty: 300, unit: 'g', aliases: ['calamari', 'tintenfisch', 'tintenfischringe', 'oktopus'] },
+  { key: 'seitan', name: 'Seitan', icon: '🧊', location: 'kuehlschrank', category: 'protein', defaultQty: 200, unit: 'g', aliases: ['seitan', 'seitan-steak'] },
+  { key: 'sojaschnetzel', name: 'Sojageschnetzeltes / Granulat', icon: '🌾', location: 'vorratskammer', category: 'protein', defaultQty: 200, unit: 'g', aliases: ['sojaschnetzel', 'sojageschnetzeltes', 'sojagranulat', 'erbsenprotein', 'jackfruit'] },
 
   // =========================================================================
   // Pasta, Reis, Getreide & Backwaren
@@ -166,6 +205,18 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'pommes', name: 'TK-Pommes / Wedges', icon: '🍟', location: 'gefrierfach', category: 'vorrat', defaultQty: 750, unit: 'g', aliases: ['pommes', 'tk-pommes', 'pommes frites', 'wedges', 'kroketten'] },
   { key: 'kloesse', name: 'Kartoffelklöße', icon: '🥔', location: 'kuehlschrank', category: 'vorrat', defaultQty: 1, unit: 'Packung', aliases: ['klöße', 'kloesse', 'kartoffelklöße', 'knödel', 'semmelknödel'] },
   { key: 'tortillachips', name: 'Tortillachips / Nachos', icon: '🌮', location: 'vorratskammer', category: 'sonstiges', defaultQty: 200, unit: 'g', aliases: ['tortillachips', 'nachos', 'tacos'] },
+  { key: 'buchweizen', name: 'Buchweizen', icon: '🌾', location: 'vorratskammer', category: 'vorrat', defaultQty: 500, unit: 'g', aliases: ['buchweizen', 'buchweizengrütze', 'kasha'] },
+  { key: 'graupen', name: 'Graupen / Perlgraupen', icon: '🌾', location: 'vorratskammer', category: 'vorrat', defaultQty: 500, unit: 'g', aliases: ['graupen', 'perlgraupen', 'rollgerste'] },
+  { key: 'amaranth', name: 'Amaranth / Dinkelkörner', icon: '🌾', location: 'vorratskammer', category: 'vorrat', defaultQty: 500, unit: 'g', aliases: ['amaranth', 'dinkelkörner', 'grünkern', 'gerste'] },
+  { key: 'brezel', name: 'Laugenbrezel / Laugenstange', icon: '🥨', location: 'vorratskammer', category: 'vorrat', defaultQty: 2, unit: 'Stk', aliases: ['brezel', 'laugenbrezel', 'laugenstange', 'laugenbrötchen', 'laugengebäck'] },
+  { key: 'bagel', name: 'Bagels', icon: '🥯', location: 'vorratskammer', category: 'vorrat', defaultQty: 4, unit: 'Stk', aliases: ['bagel', 'bagels'] },
+  { key: 'croissant', name: 'Croissants', icon: '🥐', location: 'vorratskammer', category: 'vorrat', defaultQty: 2, unit: 'Stk', aliases: ['croissant', 'croissants', 'buttercroissant'] },
+  { key: 'focaccia', name: 'Focaccia', icon: '🥖', location: 'vorratskammer', category: 'vorrat', defaultQty: 1, unit: 'Packung', aliases: ['focaccia'] },
+  { key: 'knaeckebrot', name: 'Knäckebrot / Zwieback', icon: '🍞', location: 'vorratskammer', category: 'vorrat', defaultQty: 1, unit: 'Packung', aliases: ['knäckebrot', 'knaeckebrot', 'zwieback', 'reiswaffeln'] },
+  { key: 'reispapier', name: 'Reispapier', icon: '🫓', location: 'vorratskammer', category: 'vorrat', defaultQty: 1, unit: 'Packung', aliases: ['reispapier', 'sommerrollenblätter'] },
+  { key: 'gyoza', name: 'Gyoza / Dumplings (TK)', icon: '🥟', location: 'gefrierfach', category: 'vorrat', defaultQty: 300, unit: 'g', aliases: ['gyoza', 'dumplings', 'teigtaschen', 'dim sum', 'wantan'] },
+  { key: 'hefeteig', name: 'Frischer Hefeteig / Mürbeteig', icon: '🥧', location: 'kuehlschrank', category: 'vorrat', defaultQty: 1, unit: 'Packung', aliases: ['hefeteig', 'mürbeteig', 'muerbeteig', 'quicheteig'] },
+  { key: 'loeffelbiskuit', name: 'Löffelbiskuit / Butterkekse', icon: '🍪', location: 'vorratskammer', category: 'vorrat', defaultQty: 200, unit: 'g', aliases: ['löffelbiskuit', 'loeffelbiskuit', 'butterkekse', 'spekulatius', 'kekse'] },
 
   // =========================================================================
   // Konserven, Gläser & Soßen
@@ -194,6 +245,21 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'sriracha', name: 'Chilisoße / Sriracha', icon: '🌶️', location: 'kuehlschrank', category: 'konserven', defaultQty: 1, unit: 'Packung', aliases: ['sriracha', 'chilisoße', 'chilisauce', 'sweet chili', 'sambal oelek', 'tabasco'] },
   { key: 'sojasosse', name: 'Sojasoße', icon: '🥢', location: 'gewuerze', category: 'gewuerze', defaultQty: 250, unit: 'ml', aliases: ['sojasoße', 'sojasosse', 'sojasauce', 'tamari', 'teriyaki', 'teriyakisoße'] },
   { key: 'gemuesebruehe', name: 'Gemüsebrühe', icon: '🍲', location: 'gewuerze', category: 'gewuerze', defaultQty: 1, unit: 'Packung', aliases: ['gemüsebrühe', 'gemuesebruehe', 'brühe', 'bouillon', 'hühnerbrühe', 'rinderbrühe', 'fond'] },
+  { key: 'bambussprossen', name: 'Bambussprossen', icon: '🎍', location: 'vorratskammer', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['bambussprossen', 'bambus'] },
+  { key: 'artischocken', name: 'Artischockenherzen', icon: '🫙', location: 'vorratskammer', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['artischocken', 'artischockenherzen'] },
+  { key: 'meerrettich', name: 'Meerrettich', icon: '🫙', location: 'kuehlschrank', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['meerrettich', 'sahnemeerrettich', 'kren'] },
+  { key: 'peperoni_glas', name: 'Peperoni (eingelegt)', icon: '🌶️', location: 'kuehlschrank', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['eingelegte peperoni', 'peperoni im glas', 'pepperoncini'] },
+  { key: 'fischsosse', name: 'Fischsoße', icon: '🥢', location: 'gewuerze', category: 'gewuerze', defaultQty: 200, unit: 'ml', aliases: ['fischsoße', 'fischsosse', 'fischsauce', 'nam pla'] },
+  { key: 'austernsosse', name: 'Austernsauce / Hoisin', icon: '🥢', location: 'kuehlschrank', category: 'konserven', defaultQty: 200, unit: 'ml', aliases: ['austernsauce', 'austernsoße', 'hoisin', 'hoisinsoße'] },
+  { key: 'worcestersosse', name: 'Worcestersoße', icon: '🍾', location: 'gewuerze', category: 'gewuerze', defaultQty: 150, unit: 'ml', aliases: ['worcestersoße', 'worcestersosse', 'worcestershire'] },
+  { key: 'miso', name: 'Misopaste', icon: '🥣', location: 'kuehlschrank', category: 'konserven', defaultQty: 200, unit: 'g', aliases: ['miso', 'misopaste', 'shiro miso'] },
+  { key: 'gochujang', name: 'Gochujang (Chilipaste)', icon: '🌶️', location: 'kuehlschrank', category: 'konserven', defaultQty: 200, unit: 'g', aliases: ['gochujang', 'koreanische chilipaste'] },
+  { key: 'harissa', name: 'Harissa', icon: '🌶️', location: 'kuehlschrank', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['harissa', 'harissapaste'] },
+  { key: 'salsa', name: 'Salsa / Taco-Soße', icon: '🍅', location: 'kuehlschrank', category: 'konserven', defaultQty: 1, unit: 'Glas', aliases: ['salsa', 'taco-soße', 'tomatensalsa', 'enchiladasoße'] },
+  { key: 'tzatziki', name: 'Tzatziki', icon: '🥣', location: 'kuehlschrank', category: 'konserven', defaultQty: 200, unit: 'g', aliases: ['tzatziki', 'zaziki', 'tsatsiki'] },
+  { key: 'hollandaise', name: 'Sauce Hollandaise', icon: '🥣', location: 'vorratskammer', category: 'konserven', defaultQty: 250, unit: 'ml', aliases: ['hollandaise', 'sauce hollandaise', 'béarnaise'] },
+  { key: 'weisswein', name: 'Weißwein (zum Kochen)', icon: '🍷', location: 'vorratskammer', category: 'konserven', defaultQty: 250, unit: 'ml', aliases: ['weißwein', 'weisswein', 'kochwein'] },
+  { key: 'rotwein', name: 'Rotwein (zum Kochen)', icon: '🍷', location: 'vorratskammer', category: 'konserven', defaultQty: 250, unit: 'ml', aliases: ['rotwein', 'portwein'] },
 
   // =========================================================================
   // Gewürze, Öle, Backzutaten, Nüsse & Süßes
@@ -219,7 +285,20 @@ window.FRISCHFACH_DATA.CATALOG = [
   { key: 'schokolade', name: 'Schokolade', icon: '🍫', location: 'vorratskammer', category: 'sonstiges', defaultQty: 100, unit: 'g', aliases: ['schokolade', 'zartbitterschokolade', 'vollmilchschokolade', 'schokodrops', 'kuvertüre', 'nutella', 'schokocreme'] },
   { key: 'nuesse', name: 'Nüsse / Kerne', icon: '🥜', location: 'vorratskammer', category: 'sonstiges', defaultQty: 150, unit: 'g', aliases: ['nüsse', 'nuesse', 'walnüsse', 'cashews', 'mandeln', 'pinienkerne', 'erdnüsse', 'haselnüsse', 'sonnenblumenkerne', 'kürbiskerne'] },
   { key: 'sesam', name: 'Sesam', icon: '🌾', location: 'gewuerze', category: 'gewuerze', defaultQty: 100, unit: 'g', aliases: ['sesam', 'sesamsamen', 'schwarzer sesam'] },
-  { key: 'chiasamen', name: 'Chia- / Leinsamen', icon: '🌾', location: 'vorratskammer', category: 'sonstiges', defaultQty: 200, unit: 'g', aliases: ['chiasamen', 'chia', 'leinsamen', 'flohsamenschalen', 'kokosraspeln'] }
+  { key: 'chiasamen', name: 'Chia- / Leinsamen', icon: '🌾', location: 'vorratskammer', category: 'sonstiges', defaultQty: 200, unit: 'g', aliases: ['chiasamen', 'chia', 'leinsamen', 'flohsamenschalen', 'kokosraspeln'] },
+  { key: 'chiliflocken', name: 'Chiliflocken / Cayenne', icon: '🌶️', location: 'gewuerze', category: 'gewuerze', defaultQty: 40, unit: 'g', aliases: ['chiliflocken', 'cayennepfeffer', 'cayenne', 'pul biber'] },
+  { key: 'lorbeer', name: 'Lorbeerblätter', icon: '🌿', location: 'gewuerze', category: 'gewuerze', defaultQty: 1, unit: 'Packung', aliases: ['lorbeer', 'lorbeerblatt', 'lorbeerblätter', 'wacholderbeeren'] },
+  { key: 'kardamom', name: 'Kardamom / Nelken', icon: '🤎', location: 'gewuerze', category: 'gewuerze', defaultQty: 30, unit: 'g', aliases: ['kardamom', 'nelken', 'sternanis', 'piment', 'lebkuchengewürz'] },
+  { key: 'ras_el_hanout', name: 'Ras el Hanout / Za\'atar', icon: '🧂', location: 'gewuerze', category: 'gewuerze', defaultQty: 50, unit: 'g', aliases: ['ras el hanout', 'zaatar', 'sumach', 'baharat', 'fünf-gewürze'] },
+  { key: 'vanille', name: 'Vanilleextrakt / Schote', icon: '🌼', location: 'gewuerze', category: 'gewuerze', defaultQty: 1, unit: 'Packung', aliases: ['vanille', 'vanilleextrakt', 'vanilleschote', 'vanillepaste'] },
+  { key: 'puddingpulver', name: 'Puddingpulver', icon: '🍮', location: 'vorratskammer', category: 'vorrat', defaultQty: 1, unit: 'Packung', aliases: ['puddingpulver', 'vanillepuddingpulver', 'schokopuddingpulver'] },
+  { key: 'gelatine', name: 'Gelatine / Agar-Agar', icon: '✨', location: 'vorratskammer', category: 'gewuerze', defaultQty: 1, unit: 'Packung', aliases: ['gelatine', 'blattgelatine', 'agar-agar', 'agar agar'] },
+  { key: 'mohn', name: 'Mohn', icon: '⚫', location: 'vorratskammer', category: 'sonstiges', defaultQty: 200, unit: 'g', aliases: ['mohn', 'mohnback', 'blaumohn'] },
+  { key: 'pistazien', name: 'Pistazien', icon: '🥜', location: 'vorratskammer', category: 'sonstiges', defaultQty: 100, unit: 'g', aliases: ['pistazien', 'pekannüsse', 'macadamia'] },
+  { key: 'kuerbiskernoel', name: 'Kürbiskernöl / Walnussöl', icon: '🫒', location: 'gewuerze', category: 'gewuerze', defaultQty: 250, unit: 'ml', aliases: ['kürbiskernöl', 'kuerbiskernoel', 'walnussöl', 'leinöl', 'trüffelöl'] },
+  { key: 'hefeflocken', name: 'Hefeflocken', icon: '🟡', location: 'vorratskammer', category: 'gewuerze', defaultQty: 150, unit: 'g', aliases: ['hefeflocken', 'edelhefeflocken'] },
+  { key: 'espresso', name: 'Espresso / Kaffee', icon: '☕', location: 'vorratskammer', category: 'sonstiges', defaultQty: 250, unit: 'g', aliases: ['espresso', 'kaffee', 'kaffeepulver', 'instantkaffee'] },
+  { key: 'vanilleeis', name: 'Vanilleeis', icon: '🍨', location: 'gefrierfach', category: 'sonstiges', defaultQty: 500, unit: 'ml', aliases: ['vanilleeis', 'speiseeis', 'eiscreme', 'schokoladeneis'] }
 ];
 
 // Schnell-Chips für 1-Klick-Start

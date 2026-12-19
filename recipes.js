@@ -1,4 +1,4 @@
-// FrischFach — Kuratierte Rezeptdatenbank (78 abwechslungsreiche Alltagsrezepte)
+// FrischFach — Kuratierte Rezeptdatenbank (130 abwechslungsreiche Alltagsrezepte)
 window.FRISCHFACH_DATA = window.FRISCHFACH_DATA || {};
 
 window.FRISCHFACH_DATA.RECIPES = [
@@ -2058,6 +2058,1400 @@ window.FRISCHFACH_DATA.RECIPES = [
       'Mehl, Backpulver und eine Prise Salz abwechselnd mit der Milch zu einem glatten Teig verrühren.',
       'Waffeleisen vorheizen, leicht einfetten und portionsweise goldbraune Waffeln ausbacken.',
       'Mit Puderzucker bestäuben und nach Wunsch mit Beeren, Apfelmus oder Sahne genießen.'
+    ]
+  },
+
+  // =========================================================================
+  // Weitere Deutsche & Österreichische Klassiker
+  // =========================================================================
+  {
+    id: 'rindergulasch-klassisch',
+    title: 'Zartes Rindergulasch',
+    subtitle: 'Aromatisch geschmort mit Paprika, Zwiebeln & einem Schuss Rotwein',
+    emoji: '🍲',
+    gradient: 'linear-gradient(135deg, #9B2226 0%, #CA6702 100%)',
+    timeMin: 60,
+    servings: 4,
+    difficulty: 'Mittel',
+    tags: ['Herzhaft', 'One-Pot'],
+    ingredients: [
+      { key: 'rindfleisch', name: 'Rindfleisch (Steak / Gulasch)', qty: 600, unit: 'g' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 3, unit: 'Stk' },
+      { key: 'paprika', name: 'Paprika', qty: 2, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'tomatenmark', name: 'Tomatenmark', qty: 2, unit: 'EL' },
+      { key: 'paprikapulver', name: 'Paprikapulver', qty: 2, unit: 'EL' },
+      { key: 'rotwein', name: 'Rotwein (zum Kochen)', qty: 150, unit: 'ml' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 400, unit: 'ml' },
+      { key: 'lorbeer', name: 'Lorbeerblätter', qty: 2, unit: 'Stk' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 2, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Rindfleisch in mundgerechte Würfel schneiden, Zwiebeln grob und Paprika in Stücke schneiden.',
+      'Fleisch in heißem Öl portionsweise scharf anbraten und herausnehmen.',
+      'Zwiebeln im Bratensatz glasig braten, Tomatenmark, Knoblauch und Paprikapulver kurz mitrösten.',
+      'Mit Rotwein ablöschen, Brühe und Lorbeerblätter zugeben, Fleisch wieder einlegen und abgedeckt ca. 45–50 Minuten sanft schmoren.',
+      'Paprika die letzten 15 Minuten mitgaren, kräftig abschmecken und zu Klößen, Spätzle oder Nudeln servieren.'
+    ]
+  },
+  {
+    id: 'zuercher-geschnetzeltes',
+    title: 'Geschnetzeltes Zürcher Art',
+    subtitle: 'Zartes Fleisch & Champignons in feiner Weißwein-Rahmsoße',
+    emoji: '🍄',
+    gradient: 'linear-gradient(135deg, #DDA15E 0%, #606C38 100%)',
+    timeMin: 25,
+    servings: 3,
+    difficulty: 'Einfach',
+    tags: ['Herzhaft'],
+    ingredients: [
+      { key: 'kalb', name: 'Kalbfleisch', qty: 400, unit: 'g' },
+      { key: 'champignons', name: 'Champignons / Pilze', qty: 250, unit: 'g' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'butter', name: 'Butter', qty: 20, unit: 'g' },
+      { key: 'weisswein', name: 'Weißwein (zum Kochen)', qty: 100, unit: 'ml' },
+      { key: 'sahne', name: 'Sahne', qty: 200, unit: 'ml' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 150, unit: 'ml' },
+      { key: 'petersilie', name: 'Petersilie', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Fleisch in feine Streifen schneiden, Champignons in Scheiben und Zwiebel fein würfeln.',
+      'Fleisch in heißer Butter 2 Minuten scharf anbraten, salzen, pfeffern und beiseitestellen.',
+      'Zwiebel und Champignons im selben Bratensatz anbraten, mit Weißwein ablöschen und kurz einkochen.',
+      'Brühe und Sahne angießen und 6–8 Minuten sämig einkochen lassen.',
+      'Fleisch samt Saft wieder einrühren, kurz erwärmen und mit frischer Petersilie zu Reis, Spätzle oder Rösti servieren.'
+    ]
+  },
+  {
+    id: 'koenigsberger-klopse',
+    title: 'Königsberger Klopse',
+    subtitle: 'Zarte Hackbällchen in cremiger Zitronen-Kapernsoße',
+    emoji: '🧆',
+    gradient: 'linear-gradient(135deg, #E9C46A 0%, #8D99AE 100%)',
+    timeMin: 35,
+    servings: 3,
+    difficulty: 'Mittel',
+    tags: ['Herzhaft'],
+    ingredients: [
+      { key: 'hackfleisch', name: 'Hackfleisch', qty: 500, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 1, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'semmelbroesel', name: 'Semmelbrösel / Paniermehl', qty: 40, unit: 'g' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 700, unit: 'ml' },
+      { key: 'butter', name: 'Butter', qty: 30, unit: 'g' },
+      { key: 'mehl', name: 'Mehl', qty: 30, unit: 'g' },
+      { key: 'sahne', name: 'Sahne', qty: 100, unit: 'ml' },
+      { key: 'kapern', name: 'Kapern', qty: 2, unit: 'EL' },
+      { key: 'zitrone', name: 'Zitrone', qty: 0.5, unit: 'Stk' },
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 600, unit: 'g' }
+    ],
+    steps: [
+      'Kartoffeln schälen und in Salzwasser ca. 20 Minuten gar kochen.',
+      'Hackfleisch mit fein gewürfelter Zwiebel, Ei, Semmelbröseln, Salz und Pfeffer verkneten und zu Klopsen formen.',
+      'Klopse in siedender Brühe ca. 12–15 Minuten gar ziehen lassen, dann herausheben und Brühe auffangen.',
+      'Butter schmelzen, Mehl einrühren und mit 450 ml der Kochbrühe sowie Sahne glatt aufkochen.',
+      'Kapern und Zitronensaft zugeben, abschmecken, Klopse in die Soße legen und mit den Salzkartoffeln servieren.'
+    ]
+  },
+  {
+    id: 'spargel-hollandaise',
+    title: 'Frischer Spargel mit Hollandaise',
+    subtitle: 'Frühlingsklassiker mit neuen Kartoffeln & feinem Schinken',
+    emoji: '🌿',
+    gradient: 'linear-gradient(135deg, #95D5B2 0%, #F6BD60 100%)',
+    timeMin: 25,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell'],
+    ingredients: [
+      { key: 'spargel', name: 'Spargel', qty: 500, unit: 'g' },
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 500, unit: 'g' },
+      { key: 'hollandaise', name: 'Sauce Hollandaise', qty: 250, unit: 'ml' },
+      { key: 'butter', name: 'Butter', qty: 15, unit: 'g' },
+      { key: 'zitrone', name: 'Zitrone', qty: 0.5, unit: 'Stk' },
+      { key: 'petersilie', name: 'Petersilie', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Kartoffeln waschen und in Salzwasser 18–20 Minuten gar kochen.',
+      'Spargel je nach Sorte schälen und holzige Enden abschneiden.',
+      'Spargel in Salzwasser mit einer Prise Zucker, etwas Butter und Zitronensaft 10–14 Minuten bissfest garen.',
+      'Sauce Hollandaise sanft erwärmen, alles auf vorgewärmten Tellern anrichten und mit Petersilie bestreuen.'
+    ]
+  },
+  {
+    id: 'maultaschen-ei-pfanne',
+    title: 'Knusprige Maultaschen-Pfanne',
+    subtitle: 'Schwäbischer Feierabend-Favorit mit geschmolzenen Zwiebeln & Ei',
+    emoji: '🥟',
+    gradient: 'linear-gradient(135deg, #E9C46A 0%, #E76F51 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Herzhaft', 'Schnell', 'One-Pot'],
+    ingredients: [
+      { key: 'tortellini', name: 'Maultaschen / Tortellini', qty: 360, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 3, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'butter', name: 'Butter', qty: 20, unit: 'g' },
+      { key: 'schnittlauch', name: 'Schnittlauch', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Maultaschen in Streifen schneiden, Zwiebel in feine Ringe hobeln.',
+      'Butter in einer großen Pfanne erhitzen und Maultaschen samt Zwiebeln 6–8 Minuten goldbraun anbraten.',
+      'Eier mit Salz und Pfeffer verquirlen, über die Maultaschen gießen und unter Rühren stocken lassen.',
+      'Mit frischem Schnittlauch bestreuen und nach Wunsch mit grünem Salat servieren.'
+    ]
+  },
+  {
+    id: 'schinken-nudeln',
+    title: 'Gebratene Schinken-Nudeln',
+    subtitle: 'Knusprig aus der Pfanne mit Ei, Schnittlauch & etwas Käse',
+    emoji: '🍝',
+    gradient: 'linear-gradient(135deg, #F4A261 0%, #E63946 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Herzhaft', 'Schnell', 'Pasta', 'One-Pot'],
+    ingredients: [
+      { key: 'nudeln', name: 'Nudeln / Pasta', qty: 250, unit: 'g' },
+      { key: 'speck', name: 'Speck / Schinken', qty: 150, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 2, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'butter', name: 'Butter', qty: 20, unit: 'g' },
+      { key: 'kaese', name: 'Käse (gerieben)', qty: 40, unit: 'g' },
+      { key: 'schnittlauch', name: 'Schnittlauch', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Nudeln in Salzwasser al dente kochen und gut abtropfen lassen (ideal auch für Nudeln vom Vortag).',
+      'Schinken und Zwiebel würfeln und in Butter 4 Minuten anbraten.',
+      'Nudeln dazugeben und bei mittlerer bis hoher Hitze knusprig braten.',
+      'Verquirlte Eier darübergießen, kurz stocken lassen, Käse und Schnittlauch unterheben und servieren.'
+    ]
+  },
+  {
+    id: 'kartoffel-reibekuchen',
+    title: 'Knusprige Kartoffel-Reibekuchen',
+    subtitle: 'Goldbraune Kartoffelpuffer mit fruchtigem Apfelmus',
+    emoji: '🥔',
+    gradient: 'linear-gradient(135deg, #DDA15E 0%, #BC6C25 100%)',
+    timeMin: 25,
+    servings: 3,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch'],
+    ingredients: [
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 800, unit: 'g' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'eier', name: 'Eier', qty: 2, unit: 'Stk' },
+      { key: 'mehl', name: 'Mehl', qty: 3, unit: 'EL' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 5, unit: 'EL', staple: true },
+      { key: 'apfelmus', name: 'Apfelmus / Apfelmark', qty: 250, unit: 'g' }
+    ],
+    steps: [
+      'Kartoffeln und Zwiebel schälen, grob reiben und in einem sauberen Küchentuch kräftig ausdrücken.',
+      'Masse mit Eiern, Mehl, Salz und einer Prise Muskat vermengen.',
+      'Reichlich Öl in einer Pfanne erhitzen, flache Puffer hineinsetzen und von beiden Seiten 3–4 Minuten goldbraun ausbacken.',
+      'Auf Küchenpapier abtropfen lassen und heiß mit Apfelmus servieren.'
+    ]
+  },
+  {
+    id: 'zwiebelkuchen-herzhaft',
+    title: 'Herzhafter Zwiebelkuchen',
+    subtitle: 'Saftig-würzig mit geschmorten Zwiebeln, Schmand & Speck',
+    emoji: '🥧',
+    gradient: 'linear-gradient(135deg, #E9C46A 0%, #B5838D 100%)',
+    timeMin: 45,
+    servings: 4,
+    difficulty: 'Einfach',
+    tags: ['Herzhaft'],
+    ingredients: [
+      { key: 'hefeteig', name: 'Frischer Hefeteig / Mürbeteig', qty: 1, unit: 'Packung' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 6, unit: 'Stk' },
+      { key: 'speck', name: 'Speck / Schinken', qty: 150, unit: 'g' },
+      { key: 'schmand', name: 'Schmand / Crème fraîche', qty: 200, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 3, unit: 'Stk' },
+      { key: 'kaese', name: 'Käse (gerieben)', qty: 100, unit: 'g' },
+      { key: 'butter', name: 'Butter', qty: 20, unit: 'g' },
+      { key: 'kreuzkuemmel', name: 'Kreuzkümmel / Kümmel', qty: 1, unit: 'TL' }
+    ],
+    steps: [
+      'Backofen auf 190 °C Ober-/Unterhitze vorheizen. Teig auf einem Blech oder in einer Springform ausrollen und Rand hochziehen.',
+      'Zwiebeln in feine Ringe schneiden, mit Speck und Butter 10 Minuten weich und glasig dünsten, dann kurz abkühlen lassen.',
+      'Schmand, Eier, Käse, Kümmel, Salz und Pfeffer verquirlen und mit den Zwiebeln mischen.',
+      'Masse auf dem Teig verteilen und 30–35 Minuten goldbraun backen.'
+    ]
+  },
+  {
+    id: 'linseneintopf-wuerstchen',
+    title: 'Deftiger Linseneintopf mit Würstchen',
+    subtitle: 'Herzhafter Klassiker mit Suppengemüse & einem Spritzer Essig',
+    emoji: '🍲',
+    gradient: 'linear-gradient(135deg, #9C6644 0%, #606C38 100%)',
+    timeMin: 30,
+    servings: 4,
+    difficulty: 'Einfach',
+    tags: ['Herzhaft', 'One-Pot'],
+    ingredients: [
+      { key: 'linsen', name: 'Linsen', qty: 250, unit: 'g' },
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 400, unit: 'g' },
+      { key: 'karotten', name: 'Karotten', qty: 200, unit: 'g' },
+      { key: 'sellerie', name: 'Sellerie', qty: 150, unit: 'g' },
+      { key: 'lauch', name: 'Lauch / Porree', qty: 1, unit: 'Stk' },
+      { key: 'wiener', name: 'Wiener / Bockwurst', qty: 4, unit: 'Stk' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 1000, unit: 'ml' },
+      { key: 'essig', name: 'Balsamico / Essig', qty: 1, unit: 'EL' },
+      { key: 'senf', name: 'Senf', qty: 1, unit: 'TL' }
+    ],
+    steps: [
+      'Kartoffeln, Karotten, Sellerie und Lauch putzen und klein würfeln.',
+      'Gemüse in einem großen Topf kurz anschwitzen, Linsen dazugeben und mit Gemüsebrühe aufgießen.',
+      'Abgedeckt 20–25 Minuten weich köcheln lassen.',
+      'Würstchen in Scheiben schneiden und 5 Minuten im Eintopf erwärmen. Mit Essig, Senf, Salz und Pfeffer abschmecken.'
+    ]
+  },
+  {
+    id: 'rahmchampignons-kloesse',
+    title: 'Rahm-Champignons mit Klößen',
+    subtitle: 'Aromatische Pilz-Sahne-Soße zu lockeren Kartoffelklößen',
+    emoji: '🍄',
+    gradient: 'linear-gradient(135deg, #BC6C25 0%, #A98467 100%)',
+    timeMin: 25,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch'],
+    ingredients: [
+      { key: 'champignons', name: 'Champignons / Pilze', qty: 400, unit: 'g' },
+      { key: 'kloesse', name: 'Kartoffelklöße', qty: 1, unit: 'Packung' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 1, unit: 'Zehen' },
+      { key: 'sahne', name: 'Sahne', qty: 200, unit: 'ml' },
+      { key: 'butter', name: 'Butter', qty: 20, unit: 'g' },
+      { key: 'thymian', name: 'Thymian', qty: 0.5, unit: 'Bund' },
+      { key: 'petersilie', name: 'Petersilie', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Klöße nach Packungsanweisung in leicht siedendem Salzwasser gar ziehen lassen.',
+      'Champignons putzen und in Scheiben schneiden, Zwiebel und Knoblauch fein würfeln.',
+      'Pilze in heißer Butter 5 Minuten kräftig anbraten, dann Zwiebel, Knoblauch und Thymian mitdünsten.',
+      'Mit Sahne und einem Schuss Wasser ablöschen, 6 Minuten cremig einkochen, würzen und mit Petersilie zu den Klößen servieren.'
+    ]
+  },
+  {
+    id: 'gruenkohl-kartoffel-pfanne',
+    title: 'Würzige Grünkohl-Kartoffel-Pfanne',
+    subtitle: 'Norddeutscher Winterklassiker schnell aus der Pfanne',
+    emoji: '🥬',
+    gradient: 'linear-gradient(135deg, #2D6A4F 0%, #52796F 100%)',
+    timeMin: 30,
+    servings: 3,
+    difficulty: 'Einfach',
+    tags: ['Herzhaft', 'One-Pot'],
+    ingredients: [
+      { key: 'gruenkohl', name: 'Grünkohl', qty: 500, unit: 'g' },
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 500, unit: 'g' },
+      { key: 'wiener', name: 'Wiener / Mettwurst', qty: 4, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 250, unit: 'ml' },
+      { key: 'senf', name: 'Senf', qty: 1, unit: 'EL' },
+      { key: 'butter', name: 'Butter', qty: 20, unit: 'g' }
+    ],
+    steps: [
+      'Kartoffeln schälen und würfeln, Grünkohl waschen und grob zupfen, Zwiebel würfeln.',
+      'Zwiebel und Kartoffeln in Butter 5 Minuten anbraten.',
+      'Grünkohl portionsweise unterheben, Brühe angießen und abgedeckt 18 Minuten weich schmoren.',
+      'Würstchen in Stücken 5 Minuten mit erwärmen, mit Senf, Salz und Pfeffer kräftig abschmecken.'
+    ]
+  },
+  {
+    id: 'spinat-kartoffeln-spiegelei',
+    title: 'Rahmspinat mit Kartoffeln & Spiegelei',
+    subtitle: 'Der geliebte Kindheitsklassiker — schnell, cremig & vollwertig',
+    emoji: '🍳',
+    gradient: 'linear-gradient(135deg, #40916C 0%, #F4A261 100%)',
+    timeMin: 20,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell'],
+    ingredients: [
+      { key: 'spinat', name: 'Spinat', qty: 400, unit: 'g' },
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 500, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 4, unit: 'Stk' },
+      { key: 'sahne', name: 'Sahne', qty: 100, unit: 'ml' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 1, unit: 'Zehen' },
+      { key: 'butter', name: 'Butter', qty: 25, unit: 'g' },
+      { key: 'muskat', name: 'Muskatnuss', qty: 1, unit: 'TL' }
+    ],
+    steps: [
+      'Kartoffeln schälen, würfeln und in Salzwasser 15–18 Minuten gar kochen.',
+      'Zwiebel und Knoblauch in der Hälfte der Butter andünsten, Spinat zugeben und zusammenfallen lassen.',
+      'Sahne angießen, 3 Minuten köcheln und mit Salz, Pfeffer und Muskat abschmecken.',
+      'In der restlichen Butter Spiegeleier braten und alles zusammen heiß anrichten.'
+    ]
+  },
+
+  // =========================================================================
+  // Italienisch & Mediterran
+  // =========================================================================
+  {
+    id: 'spaghetti-cacio-e-pepe',
+    title: 'Original Spaghetti Cacio e Pepe',
+    subtitle: 'Römischer Kult-Klassiker aus nur 3 Zutaten — seidig & pfeffrig',
+    emoji: '🍝',
+    gradient: 'linear-gradient(135deg, #F6BD60 0%, #6C757D 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Pasta'],
+    ingredients: [
+      { key: 'nudeln', name: 'Nudeln / Pasta', qty: 250, unit: 'g' },
+      { key: 'parmesan', name: 'Parmesan / Pecorino', qty: 100, unit: 'g' },
+      { key: 'pfeffer', name: 'Pfeffer', qty: 2, unit: 'TL' },
+      { key: 'butter', name: 'Butter', qty: 15, unit: 'g' }
+    ],
+    steps: [
+      'Spaghetti in wenig Salzwasser (für extra Stärke) al dente kochen und eine große Tasse Kochwasser auffangen.',
+      'Frisch grob gemahlenen schwarzen Pfeffer in einer Pfanne mit Butter 1 Minute duftend anrösten.',
+      'Fein geriebenen Käse in einer Schüssel mit etwas warmem Nudelwasser zu einer glatten Paste verrühren.',
+      'Nudeln in die Pfanne geben, vom Herd nehmen und die Käse-Paste mit schluckweise Nudelwasser cremig unterschwenken.'
+    ]
+  },
+  {
+    id: 'pasta-al-limone',
+    title: 'Seidige Pasta al Limone',
+    subtitle: 'Frische Zitronen-Parmesan-Pasta wie an der Amalfiküste',
+    emoji: '🍋',
+    gradient: 'linear-gradient(135deg, #F9C74F 0%, #90BE6D 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Pasta'],
+    ingredients: [
+      { key: 'nudeln', name: 'Nudeln / Pasta', qty: 250, unit: 'g' },
+      { key: 'zitrone', name: 'Zitrone', qty: 1, unit: 'Stk' },
+      { key: 'parmesan', name: 'Parmesan', qty: 70, unit: 'g' },
+      { key: 'butter', name: 'Butter', qty: 40, unit: 'g' },
+      { key: 'sahne', name: 'Sahne', qty: 80, unit: 'ml' },
+      { key: 'basilikum', name: 'Basilikum', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Nudeln al dente kochen und 100 ml Nudelwasser auffangen.',
+      'Zitronenschale fein abreiben und Saft auspressen.',
+      'Butter in einer Pfanne schmelzen, Zitronenabrieb, Saft und Sahne kurz erwärmen.',
+      'Nudeln, Parmesan und Nudelwasser unterschwenken, bis die Soße seidig glänzt. Mit Basilikum und Pfeffer servieren.'
+    ]
+  },
+  {
+    id: 'pasta-alla-norma',
+    title: 'Pasta alla Norma',
+    subtitle: 'Sizilianische Pasta mit gerösteter Aubergine, Tomaten & Ricotta',
+    emoji: '🍆',
+    gradient: 'linear-gradient(135deg, #7209B7 0%, #E63946 100%)',
+    timeMin: 25,
+    servings: 2,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch', 'Pasta'],
+    ingredients: [
+      { key: 'nudeln', name: 'Nudeln / Pasta', qty: 250, unit: 'g' },
+      { key: 'aubergine', name: 'Aubergine', qty: 1, unit: 'Stk' },
+      { key: 'dosentomaten', name: 'Gehackte Tomaten (Dose)', qty: 1, unit: 'Dose' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'ricotta', name: 'Ricotta', qty: 100, unit: 'g' },
+      { key: 'basilikum', name: 'Basilikum', qty: 0.5, unit: 'Bund' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 3, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Aubergine würfeln, leicht salzen und in Olivenöl 8 Minuten rundherum goldbraun anbraten.',
+      'Gehackten Knoblauch und Dosentomaten dazugeben, mit Salz, Pfeffer und etwas Oregano 10 Minuten köcheln.',
+      'Nudeln al dente kochen und direkt mit der Auberginen-Tomatensoße vermengen.',
+      'Mit frischem Ricotta und gezupftem Basilikum toppen.'
+    ]
+  },
+  {
+    id: 'gnocchi-sorrentina',
+    title: 'Gnocchi alla Sorrentina',
+    subtitle: 'In Tomatensoße & Mozzarella goldbraun überbacken',
+    emoji: '🍅',
+    gradient: 'linear-gradient(135deg, #E63946 0%, #F4A261 100%)',
+    timeMin: 25,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'One-Pot'],
+    ingredients: [
+      { key: 'gnocchi', name: 'Gnocchi', qty: 500, unit: 'g' },
+      { key: 'dosentomaten', name: 'Gehackte Tomaten (Dose)', qty: 1, unit: 'Dose' },
+      { key: 'mozzarella', name: 'Mozzarella', qty: 1, unit: 'Packung' },
+      { key: 'parmesan', name: 'Parmesan', qty: 40, unit: 'g' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'basilikum', name: 'Basilikum', qty: 0.5, unit: 'Bund' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 1, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Backofen auf 210 °C Ober-/Unterhitze vorheizen.',
+      'Knoblauch in Olivenöl kurz andünsten, Tomaten zugeben und 8 Minuten würzig einkochen.',
+      'Gnocchi unter die Tomatensoße mischen, in eine Auflaufform füllen und mit gezupftem Mozzarella sowie Parmesan belegen.',
+      '12–15 Minuten backen, bis der Käse Blasen wirft, und mit frischem Basilikum servieren.'
+    ]
+  },
+  {
+    id: 'spaghetti-gorgonzola-spinat',
+    title: 'Gorgonzola-Spinat-Pasta mit Walnüssen',
+    subtitle: 'Würzig-cremige Käsesoße trifft zarten Spinat & knackige Nüsse',
+    emoji: '🧀',
+    gradient: 'linear-gradient(135deg, #40916C 0%, #8D99AE 100%)',
+    timeMin: 18,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Pasta'],
+    ingredients: [
+      { key: 'nudeln', name: 'Nudeln / Pasta', qty: 250, unit: 'g' },
+      { key: 'gorgonzola', name: 'Gorgonzola / Blauschimmelkäse', qty: 120, unit: 'g' },
+      { key: 'spinat', name: 'Spinat', qty: 150, unit: 'g' },
+      { key: 'sahne', name: 'Sahne', qty: 120, unit: 'ml' },
+      { key: 'nuesse', name: 'Nüsse / Kerne', qty: 40, unit: 'g' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 1, unit: 'Zehen' }
+    ],
+    steps: [
+      'Nudeln in Salzwasser al dente kochen. Nüsse in einer trockenen Pfanne kurz anrösten und grob hacken.',
+      'Sahne mit fein gehacktem Knoblauch erwärmen und den Gorgonzola darin schmelzen lassen.',
+      'Spinat in der heißen Soße zusammenfallen lassen und mit Pfeffer und Muskat abschmecken.',
+      'Nudeln mit etwas Nudelwasser unterheben und mit den gerösteten Nüssen bestreuen.'
+    ]
+  },
+  {
+    id: 'italienische-minestrone',
+    title: 'Bunte Italienische Minestrone',
+    subtitle: 'Kräftige Gemüsesuppe mit weißen Bohnen, Pasta & Kräutern',
+    emoji: '🥣',
+    gradient: 'linear-gradient(135deg, #E76F51 0%, #2A9D8F 100%)',
+    timeMin: 30,
+    servings: 4,
+    difficulty: 'Einfach',
+    tags: ['Vegan', 'Vegetarisch', 'One-Pot'],
+    ingredients: [
+      { key: 'karotten', name: 'Karotten', qty: 200, unit: 'g' },
+      { key: 'sellerie', name: 'Sellerie', qty: 150, unit: 'g' },
+      { key: 'zucchini', name: 'Zucchini', qty: 1, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'dosentomaten', name: 'Gehackte Tomaten (Dose)', qty: 1, unit: 'Dose' },
+      { key: 'kidneybohnen', name: 'Bohnen (Dose)', qty: 1, unit: 'Dose' },
+      { key: 'nudeln', name: 'Nudeln / Pasta', qty: 100, unit: 'g' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 900, unit: 'ml' },
+      { key: 'italienische_kraeuter', name: 'Italienische Kräuter / Oregano', qty: 1, unit: 'TL' }
+    ],
+    steps: [
+      'Zwiebel, Knoblauch, Karotten, Sellerie und Zucchini klein würfeln.',
+      'Gemüse in etwas Olivenöl 5 Minuten anschwitzen, Italienische Kräuter kurz mitrösten.',
+      'Dosentomaten, abgespülte Bohnen und Gemüsebrühe angießen und 15 Minuten köcheln.',
+      'Kleine Nudeln einstreuen und weitere 8 Minuten gar kochen. Mit Salz, Pfeffer und frischem Basilikum servieren.'
+    ]
+  },
+  {
+    id: 'gyros-pfanne-tzatziki',
+    title: 'Würzige Gyros-Pfanne mit Tzatziki',
+    subtitle: 'Knuspriges Gyros mit Paprika, Zwiebeln, Reis & kühlem Tzatziki',
+    emoji: '🥙',
+    gradient: 'linear-gradient(135deg, #219EBC 0%, #E76F51 100%)',
+    timeMin: 25,
+    servings: 3,
+    difficulty: 'Sehr einfach',
+    tags: ['Herzhaft'],
+    ingredients: [
+      { key: 'gyros', name: 'Gyros (gewürzt)', qty: 400, unit: 'g' },
+      { key: 'paprika', name: 'Paprika', qty: 1, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'reis', name: 'Reis', qty: 200, unit: 'g' },
+      { key: 'tzatziki', name: 'Tzatziki', qty: 200, unit: 'g' },
+      { key: 'tomaten', name: 'Tomaten', qty: 2, unit: 'Stk' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 1, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Reis nach Packungsanweisung kochen. Zwiebel in Ringe und Paprika in Streifen schneiden.',
+      'Gyros in heißem Öl 6–8 Minuten kräftig knusprig anbraten.',
+      'Zwiebel und Paprika die letzten 4 Minuten mitbraten.',
+      'Mit Reis, gewürfelten Tomaten und reichlich Tzatziki anrichten.'
+    ]
+  },
+  {
+    id: 'tortilla-de-patatas',
+    title: 'Spanische Tortilla de Patatas',
+    subtitle: 'Saftiges Kartoffel-Zwiebel-Omelett wie in einer Tapas-Bar',
+    emoji: '🍳',
+    gradient: 'linear-gradient(135deg, #F4A261 0%, #E9C46A 100%)',
+    timeMin: 30,
+    servings: 3,
+    difficulty: 'Mittel',
+    tags: ['Vegetarisch'],
+    ingredients: [
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 500, unit: 'g' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 2, unit: 'Stk' },
+      { key: 'eier', name: 'Eier', qty: 6, unit: 'Stk' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 5, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Kartoffeln schälen und in sehr dünne Scheiben schneiden, Zwiebeln in feine Streifen.',
+      'Beides in reichlich Olivenöl bei mittlerer Hitze 15 Minuten weich schmoren (nicht verbrennen), dann abgießen.',
+      'Eier kräftig mit Salz verquirlen und die warmen Kartoffeln und Zwiebeln unterheben.',
+      'Masse in eine leicht geölte Pfanne geben, bei niedriger Hitze 6 Minuten stocken lassen, mit Hilfe eines Tellers wenden und 4 Minuten fertig braten.'
+    ]
+  },
+  {
+    id: 'patatas-bravas',
+    title: 'Knusprige Patatas Bravas',
+    subtitle: 'Ofenkartoffeln mit feuriger Paprika-Tomatensoße & Aioli',
+    emoji: '🥔',
+    gradient: 'linear-gradient(135deg, #D62828 0%, #F77F00 100%)',
+    timeMin: 35,
+    servings: 3,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegan', 'Vegetarisch'],
+    ingredients: [
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 750, unit: 'g' },
+      { key: 'dosentomaten', name: 'Gehackte Tomaten (Dose)', qty: 0.5, unit: 'Dose' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'paprikapulver', name: 'Paprikapulver', qty: 2, unit: 'TL' },
+      { key: 'chiliflocken', name: 'Chiliflocken / Cayenne', qty: 0.5, unit: 'TL' },
+      { key: 'essig', name: 'Balsamico / Essig', qty: 1, unit: 'TL' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 3, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Backofen auf 210 °C Umluft vorheizen. Kartoffeln grob würfeln, mit 2 EL Öl und Salz mischen und 25–30 Minuten knusprig backen.',
+      'Inzwischen Knoblauch im restlichen Öl andünsten, Paprikapulver und Chiliflocken kurz mitrösten.',
+      'Tomaten und Essig dazugeben, 10 Minuten dicklich einkochen und nach Wunsch fein pürieren.',
+      'Heiße Kartoffelwürfel mit der Bravas-Soße übergießen und sofort servieren.'
+    ]
+  },
+  {
+    id: 'tuerkisches-menemen',
+    title: 'Würziges Türkisches Menemen',
+    subtitle: 'Saftige Tomaten-Paprika-Rühreier direkt aus der Pfanne',
+    emoji: '🍳',
+    gradient: 'linear-gradient(135deg, #E76F51 0%, #F6BD60 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Frühstück', 'Low-Carb'],
+    ingredients: [
+      { key: 'eier', name: 'Eier', qty: 4, unit: 'Stk' },
+      { key: 'tomaten', name: 'Tomaten', qty: 3, unit: 'Stk' },
+      { key: 'paprika', name: 'Paprika', qty: 1, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'butter', name: 'Butter', qty: 20, unit: 'g' },
+      { key: 'chiliflocken', name: 'Chiliflocken / Pul Biber', qty: 1, unit: 'TL' },
+      { key: 'feta', name: 'Feta', qty: 60, unit: 'g' }
+    ],
+    steps: [
+      'Zwiebel, Paprika und Tomaten klein würfeln.',
+      'Zwiebel und Paprika in Butter 4 Minuten weich braten, dann Tomaten zugeben und 5 Minuten schmoren.',
+      'Mit Salz, Pfeffer und Chiliflocken würzen, Eier direkt in die Pfanne schlagen und sanft verrühren, bis sie cremig stocken.',
+      'Mit zerbröseltem Feta bestreuen und mit frischem Brot genießen.'
+    ]
+  },
+  {
+    id: 'boerek-spinat-feta',
+    title: 'Knuspriges Spinat-Feta-Börek',
+    subtitle: 'Goldbraune Blätterteig-Rollen mit würziger Füllung & Sesam',
+    emoji: '🥐',
+    gradient: 'linear-gradient(135deg, #2D6A4F 0%, #DDA15E 100%)',
+    timeMin: 30,
+    servings: 3,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch'],
+    ingredients: [
+      { key: 'blaetterteig', name: 'Blätterteig', qty: 1, unit: 'Packung' },
+      { key: 'spinat', name: 'Spinat', qty: 250, unit: 'g' },
+      { key: 'feta', name: 'Feta', qty: 200, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 1, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 1, unit: 'Zehen' },
+      { key: 'sesam', name: 'Sesam', qty: 2, unit: 'EL' }
+    ],
+    steps: [
+      'Ofen auf 200 °C vorheizen. Spinat mit gehacktem Knoblauch kurz andünsten, abkühlen lassen und gut ausdrücken.',
+      'Spinat mit zerbröseltem Feta, Pfeffer und Muskat mischen.',
+      'Blätterteig halbieren, Füllung als Streifen darauf verteilen, fest aufrollen und in Stücke schneiden.',
+      'Mit verquirltem Ei bestreichen, mit Sesam bestreuen und 20 Minuten goldbraun backen.'
+    ]
+  },
+
+  // =========================================================================
+  // Asiatisch & Orientalisch
+  // =========================================================================
+  {
+    id: 'pad-thai-klassisch',
+    title: 'Schnelles Pad Thai',
+    subtitle: 'Gebratene Reisnudeln mit Ei, Sprossen, Limette & Erdnüssen',
+    emoji: '🍜',
+    gradient: 'linear-gradient(135deg, #F77F00 0%, #D62828 100%)',
+    timeMin: 20,
+    servings: 2,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Pasta'],
+    ingredients: [
+      { key: 'ramen', name: 'Asia-Nudeln / Reisnudeln', qty: 200, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 2, unit: 'Stk' },
+      { key: 'sprossen', name: 'Mungobohnensprossen', qty: 120, unit: 'g' },
+      { key: 'fruehlingszwiebeln', name: 'Frühlingszwiebeln', qty: 0.5, unit: 'Bund' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'sojasosse', name: 'Sojasoße', qty: 3, unit: 'EL' },
+      { key: 'limette', name: 'Limette', qty: 1, unit: 'Stk' },
+      { key: 'honig', name: 'Honig / Zucker', qty: 1, unit: 'EL' },
+      { key: 'nuesse', name: 'Erdnüsse / Nüsse', qty: 40, unit: 'g' }
+    ],
+    steps: [
+      'Reisnudeln nach Packungsanweisung einweichen oder kurz garen und abgießen.',
+      'Sojasoße, Limettensaft, Honig und optional etwas Sriracha oder Fischsoße zu einer Würzsoße verrühren.',
+      'Knoblauch und Frühlingszwiebeln im Wok anbraten, Eier an der Seite stocken lassen.',
+      'Nudeln, Würzsoße und Sprossen 2 Minuten kräftig schwenken und mit gehackten Erdnüssen und Limettenspalten servieren.'
+    ]
+  },
+  {
+    id: 'teriyaki-lachs-bowl',
+    title: 'Teriyaki-Lachs mit Reis & Pak Choi',
+    subtitle: 'Zart glasierter Lachs auf duftendem Reis mit knackigem Gemüse',
+    emoji: '🐟',
+    gradient: 'linear-gradient(135deg, #F28482 0%, #2A9D8F 100%)',
+    timeMin: 20,
+    servings: 2,
+    difficulty: 'Einfach',
+    tags: ['Schnell'],
+    ingredients: [
+      { key: 'lachs', name: 'Lachsfilet', qty: 300, unit: 'g' },
+      { key: 'reis', name: 'Reis', qty: 180, unit: 'g' },
+      { key: 'pak_choi', name: 'Pak Choi', qty: 2, unit: 'Stk' },
+      { key: 'sojasosse', name: 'Sojasoße', qty: 3, unit: 'EL' },
+      { key: 'honig', name: 'Honig / Ahornsirup', qty: 1, unit: 'EL' },
+      { key: 'ingwer', name: 'Ingwer', qty: 1, unit: 'Stk' },
+      { key: 'sesam', name: 'Sesam', qty: 1, unit: 'EL' }
+    ],
+    steps: [
+      'Reis nach Packungsanweisung kochen. Pak Choi halbieren und waschen.',
+      'Sojasoße, Honig und fein geriebenen Ingwer verrühren.',
+      'Lachsfilets in einer Pfanne 3 Minuten je Seite braten, mit der Teriyaki-Soße übergießen und 1 Minute karamellisieren lassen.',
+      'Pak Choi kurz in etwas Öl und Wasser dünsten, alles auf Reis anrichten und mit Sesam bestreuen.'
+    ]
+  },
+  {
+    id: 'butter-chicken',
+    title: 'Cremiges Butter Chicken',
+    subtitle: 'Zartes Hähnchen in aromatischer Tomaten-Butter-Currysoße',
+    emoji: '🍛',
+    gradient: 'linear-gradient(135deg, #E76F51 0%, #F4A261 100%)',
+    timeMin: 35,
+    servings: 3,
+    difficulty: 'Einfach',
+    tags: ['Herzhaft'],
+    ingredients: [
+      { key: 'haehnchen', name: 'Hähnchenbrust', qty: 450, unit: 'g' },
+      { key: 'dosentomaten', name: 'Gehackte Tomaten (Dose)', qty: 1, unit: 'Dose' },
+      { key: 'butter', name: 'Butter', qty: 40, unit: 'g' },
+      { key: 'sahne', name: 'Sahne', qty: 120, unit: 'ml' },
+      { key: 'joghurt', name: 'Joghurt', qty: 3, unit: 'EL' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'ingwer', name: 'Ingwer', qty: 1, unit: 'Stk' },
+      { key: 'currypulver', name: 'Currypulver / Garam Masala', qty: 2, unit: 'EL' },
+      { key: 'reis', name: 'Reis', qty: 220, unit: 'g' }
+    ],
+    steps: [
+      'Hähnchen würfeln, mit Joghurt und 1 EL Currypulver mischen. Reis parallel gar kochen.',
+      'Hähnchen in der Hälfte der Butter kräftig anbraten und beiseitestellen.',
+      'Zwiebel, Knoblauch und Ingwer fein hacken, in der restlichen Butter anschwitzen, restliches Currypulver mitrösten.',
+      'Tomaten dazugeben, 10 Minuten köcheln, cremig pürieren, Sahne und Hähnchen einrühren und 5 Minuten ziehen lassen.'
+    ]
+  },
+  {
+    id: 'palak-paneer',
+    title: 'Indisches Palak Paneer',
+    subtitle: 'Würzige Spinat-Currysoße mit goldbraun gebratenem Paneer',
+    emoji: '🥬',
+    gradient: 'linear-gradient(135deg, #2D6A4F 0%, #E9C46A 100%)',
+    timeMin: 25,
+    servings: 3,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch', 'One-Pot'],
+    ingredients: [
+      { key: 'paneer', name: 'Paneer (indischer Käse)', qty: 250, unit: 'g' },
+      { key: 'spinat', name: 'Spinat', qty: 400, unit: 'g' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 2, unit: 'Zehen' },
+      { key: 'ingwer', name: 'Ingwer', qty: 1, unit: 'Stk' },
+      { key: 'tomaten', name: 'Tomaten', qty: 2, unit: 'Stk' },
+      { key: 'sahne', name: 'Sahne', qty: 80, unit: 'ml' },
+      { key: 'currypulver', name: 'Currypulver / Garam Masala', qty: 1, unit: 'EL' },
+      { key: 'ghee', name: 'Ghee / Butterschmalz', qty: 2, unit: 'EL' }
+    ],
+    steps: [
+      'Paneer würfeln und in Ghee rundherum goldbraun anbraten, dann herausnehmen.',
+      'Zwiebel, Knoblauch, Ingwer und Tomaten im selben Topf anbraten, Currypulver und Kreuzkümmel kurz mitrösten.',
+      'Spinat zugeben, zusammenfallen lassen und mit etwas Wasser und Sahne fein pürieren.',
+      'Paneer-Würfel in der Spinatsoße 5 Minuten erwärmen und mit Reis oder Naan servieren.'
+    ]
+  },
+  {
+    id: 'sommerrollen-erdnussdip',
+    title: 'Vietnamesische Sommerrollen',
+    subtitle: 'Knackiges Gemüse & Glasnudeln in Reispapier mit Erdnussdip',
+    emoji: '🌯',
+    gradient: 'linear-gradient(135deg, #52B788 0%, #F4A261 100%)',
+    timeMin: 20,
+    servings: 2,
+    difficulty: 'Einfach',
+    tags: ['Vegan', 'Vegetarisch', 'Schnell'],
+    ingredients: [
+      { key: 'reispapier', name: 'Reispapier', qty: 8, unit: 'Stk' },
+      { key: 'glasnudeln', name: 'Glasnudeln', qty: 100, unit: 'g' },
+      { key: 'gurke', name: 'Gurke', qty: 0.5, unit: 'Stk' },
+      { key: 'karotten', name: 'Karotten', qty: 2, unit: 'Stk' },
+      { key: 'avocado', name: 'Avocado', qty: 1, unit: 'Stk' },
+      { key: 'salat', name: 'Blattsalat', qty: 4, unit: 'Stk' },
+      { key: 'minze', name: 'Minze / Koriander', qty: 0.5, unit: 'Bund' },
+      { key: 'erdnussbutter', name: 'Erdnussbutter / Erdnussmus', qty: 3, unit: 'EL' },
+      { key: 'sojasosse', name: 'Sojasoße', qty: 2, unit: 'EL' },
+      { key: 'limette', name: 'Limette', qty: 0.5, unit: 'Stk' }
+    ],
+    steps: [
+      'Glasnudeln mit kochendem Wasser übergießen, 4 Minuten ziehen lassen und abschrecken.',
+      'Gurke, Karotten und Avocado in feine Streifen schneiden.',
+      'Erdnussbutter mit Sojasoße, Limettensaft und 3–4 EL warmem Wasser cremig rühren.',
+      'Reispapier kurz in lauwarmes Wasser tauchen, auf einem Brett mit Salat, Nudeln, Gemüse und Kräutern belegen, straff aufrollen und dippen.'
+    ]
+  },
+  {
+    id: 'gyoza-pak-choi-pfanne',
+    title: 'Knusprige Gyoza-Pfanne',
+    subtitle: 'Gebratene Dumplings mit Pak Choi, Sesam & Chili-Sojasoße',
+    emoji: '🥟',
+    gradient: 'linear-gradient(135deg, #E76F51 0%, #2A9D8F 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Schnell', 'One-Pot'],
+    ingredients: [
+      { key: 'gyoza', name: 'Gyoza / Dumplings (TK)', qty: 300, unit: 'g' },
+      { key: 'pak_choi', name: 'Pak Choi', qty: 2, unit: 'Stk' },
+      { key: 'fruehlingszwiebeln', name: 'Frühlingszwiebeln', qty: 0.5, unit: 'Bund' },
+      { key: 'sojasosse', name: 'Sojasoße', qty: 3, unit: 'EL' },
+      { key: 'sesamoel', name: 'Sesamöl', qty: 1, unit: 'EL' },
+      { key: 'sriracha', name: 'Chilisoße / Sriracha', qty: 1, unit: 'TL' },
+      { key: 'sesam', name: 'Sesam', qty: 1, unit: 'EL' }
+    ],
+    steps: [
+      'Gyoza in etwas Öl 2 Minuten an der Unterseite knusprig braten, 60 ml Wasser angießen und mit Deckel 5 Minuten dämpfen.',
+      'Deckel abnehmen, halbierten Pak Choi dazugeben und 3 Minuten mitbraten.',
+      'Sojasoße, Sesamöl und Sriracha verrühren und über die Pfanne träufeln.',
+      'Mit Frühlingszwiebeln und Sesam bestreuen und direkt servieren.'
+    ]
+  },
+  {
+    id: 'bibimbap-bowl',
+    title: 'Koreanische Bibimbap-Bowl',
+    subtitle: 'Bunte Reis-Bowl mit würziger Gochujang-Soße & Spiegelei',
+    emoji: '🍚',
+    gradient: 'linear-gradient(135deg, #D62828 0%, #F4A261 100%)',
+    timeMin: 25,
+    servings: 2,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch'],
+    ingredients: [
+      { key: 'reis', name: 'Reis', qty: 200, unit: 'g' },
+      { key: 'spinat', name: 'Spinat', qty: 150, unit: 'g' },
+      { key: 'karotten', name: 'Karotten', qty: 2, unit: 'Stk' },
+      { key: 'gurke', name: 'Gurke', qty: 0.5, unit: 'Stk' },
+      { key: 'champignons', name: 'Champignons / Pilze', qty: 150, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 2, unit: 'Stk' },
+      { key: 'gochujang', name: 'Gochujang (Chilipaste)', qty: 2, unit: 'EL' },
+      { key: 'sesamoel', name: 'Sesamöl', qty: 2, unit: 'EL' },
+      { key: 'sojasosse', name: 'Sojasoße', qty: 2, unit: 'EL' },
+      { key: 'sesam', name: 'Sesam', qty: 1, unit: 'EL' }
+    ],
+    steps: [
+      'Reis kochen. Karotten und Gurke in feine Streifen, Champignons in Scheiben schneiden.',
+      'Spinat, Karotten und Pilze jeweils kurz mit etwas Sesamöl und Sojasoße anbraten.',
+      'Gochujang mit 1 EL Sesamöl, etwas Wasser und einer Prise Zucker glatt rühren.',
+      'Warmen Reis in Schalen füllen, Gemüse bunt darauf anrichten, mit je einem Spiegelei, Gochujang-Soße und Sesam toppen.'
+    ]
+  },
+  {
+    id: 'miso-tofu-suppe',
+    title: 'Wärmende Miso-Tofu-Suppe',
+    subtitle: 'Japanische Umami-Brühe mit Seidentofu, Pilzen & Frühlingszwiebeln',
+    emoji: '🍜',
+    gradient: 'linear-gradient(135deg, #8D99AE 0%, #2A9D8F 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegan', 'Vegetarisch', 'Schnell', 'Low-Carb', 'One-Pot'],
+    ingredients: [
+      { key: 'miso', name: 'Misopaste', qty: 3, unit: 'EL' },
+      { key: 'tofu', name: 'Tofu', qty: 150, unit: 'g' },
+      { key: 'champignons', name: 'Champignons / Pilze', qty: 120, unit: 'g' },
+      { key: 'fruehlingszwiebeln', name: 'Frühlingszwiebeln', qty: 0.5, unit: 'Bund' },
+      { key: 'ingwer', name: 'Ingwer', qty: 1, unit: 'Stk' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 750, unit: 'ml' },
+      { key: 'sesamoel', name: 'Sesamöl', qty: 1, unit: 'TL' }
+    ],
+    steps: [
+      'Gemüsebrühe mit fein gehacktem Ingwer und Pilzscheiben 6 Minuten sanft köcheln.',
+      'Tofu klein würfeln und in die Suppe geben.',
+      'Topf vom Herd nehmen (Miso nicht kochen!), Misopaste mit etwas Brühe glatt rühren und in den Topf einrühren.',
+      'Mit Frühlingszwiebelringen und einem Tropfen Sesamöl servieren.'
+    ]
+  },
+  {
+    id: 'tom-kha-gai',
+    title: 'Aromatische Tom Kha Gai',
+    subtitle: 'Thailändische Kokos-Hühnersuppe mit Zitronengras, Ingwer & Limette',
+    emoji: '🍲',
+    gradient: 'linear-gradient(135deg, #F6BD60 0%, #2A9D8F 100%)',
+    timeMin: 25,
+    servings: 3,
+    difficulty: 'Einfach',
+    tags: ['Herzhaft', 'One-Pot', 'Low-Carb'],
+    ingredients: [
+      { key: 'haehnchen', name: 'Hähnchenbrust', qty: 350, unit: 'g' },
+      { key: 'kokosmilch', name: 'Kokosmilch', qty: 1, unit: 'Dose' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 400, unit: 'ml' },
+      { key: 'champignons', name: 'Champignons / Pilze', qty: 200, unit: 'g' },
+      { key: 'zitronengras', name: 'Zitronengras', qty: 2, unit: 'Stk' },
+      { key: 'ingwer', name: 'Ingwer', qty: 1, unit: 'Stk' },
+      { key: 'limette', name: 'Limette', qty: 1, unit: 'Stk' },
+      { key: 'fischsosse', name: 'Fischsoße', qty: 2, unit: 'EL' },
+      { key: 'koriander', name: 'Koriander', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Zitronengras andrücken und dritteln, Ingwer in Scheiben schneiden. Beides in Brühe 8 Minuten auskochen.',
+      'Kokosmilch angießen, Hähnchenstreifen und Pilze dazugeben und 10 Minuten sanft gar ziehen lassen.',
+      'Zitronengras herausfischen, mit Fischsoße, Limettensaft und nach Wunsch etwas Chili abschmecken.',
+      'Mit frischem Koriander bestreut heiß genießen.'
+    ]
+  },
+  {
+    id: 'ofen-blumenkohl-tahini',
+    title: 'Ofen-Blumenkohl mit Tahini & Granatapfel',
+    subtitle: 'Karamellisierter Blumenkohl mit Harissa, cremigem Sesam-Dip & Kernen',
+    emoji: '🥦',
+    gradient: 'linear-gradient(135deg, #E76F51 0%, #9B2226 100%)',
+    timeMin: 30,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegan', 'Vegetarisch', 'Low-Carb'],
+    ingredients: [
+      { key: 'blumenkohl', name: 'Blumenkohl', qty: 1, unit: 'Stk' },
+      { key: 'harissa', name: 'Harissa', qty: 2, unit: 'EL' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 3, unit: 'EL', staple: true },
+      { key: 'tahini', name: 'Tahini (Sesampaste)', qty: 3, unit: 'EL' },
+      { key: 'zitrone', name: 'Zitrone', qty: 1, unit: 'Stk' },
+      { key: 'granatapfel', name: 'Granatapfel', qty: 0.5, unit: 'Stk' },
+      { key: 'petersilie', name: 'Petersilie', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Backofen auf 210 °C Umluft vorheizen. Blumenkohl in Röschen teilen.',
+      'Röschen mit Olivenöl, Harissa und Salz vermengen und 22–25 Minuten goldbraun rösten.',
+      'Tahini mit Zitronensaft, einer Prise Salz und 3–4 EL kaltem Wasser cremig aufschlagen.',
+      'Blumenkohl mit Tahini-Soße beträufeln und mit Granatapfelkernen sowie Petersilie servieren.'
+    ]
+  },
+  {
+    id: 'orientalische-couscous-pfanne',
+    title: 'Orientalische Kichererbsen-Couscous-Pfanne',
+    subtitle: 'Duftet nach Ras el Hanout, gerösteter Paprika & frischer Minze',
+    emoji: '🌾',
+    gradient: 'linear-gradient(135deg, #F4A261 0%, #E76F51 100%)',
+    timeMin: 20,
+    servings: 3,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegan', 'Vegetarisch', 'Schnell', 'One-Pot'],
+    ingredients: [
+      { key: 'couscous', name: 'Couscous', qty: 200, unit: 'g' },
+      { key: 'kichererbsen', name: 'Kichererbsen', qty: 1, unit: 'Dose' },
+      { key: 'paprika', name: 'Paprika', qty: 2, unit: 'Stk' },
+      { key: 'zucchini', name: 'Zucchini', qty: 1, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'ras_el_hanout', name: 'Ras el Hanout', qty: 2, unit: 'TL' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 300, unit: 'ml' },
+      { key: 'minze', name: 'Minze', qty: 0.5, unit: 'Bund' },
+      { key: 'zitrone', name: 'Zitrone', qty: 0.5, unit: 'Stk' }
+    ],
+    steps: [
+      'Zwiebel, Paprika und Zucchini würfeln und in Olivenöl 6 Minuten kräftig anbraten.',
+      'Abgetropfte Kichererbsen und Ras el Hanout 2 Minuten mitrösten.',
+      'Couscous einstreuen, mit heißer Gemüsebrühe ablöschen, vom Herd nehmen und abgedeckt 5 Minuten quellen lassen.',
+      'Mit einer Gabel auflockern und mit Zitronensaft und frischer Minze abschmecken.'
+    ]
+  },
+
+  // =========================================================================
+  // Mexikanisch, Burger & Streetfood
+  // =========================================================================
+  {
+    id: 'hackfleisch-tacos-salsa',
+    title: 'Würzige Hackfleisch-Tacos',
+    subtitle: 'Gefüllte Tortillas mit Kreuzkümmel-Hack, Salsa, Mais & Avocado',
+    emoji: '🌮',
+    gradient: 'linear-gradient(135deg, #E76F51 0%, #52B788 100%)',
+    timeMin: 20,
+    servings: 3,
+    difficulty: 'Sehr einfach',
+    tags: ['Herzhaft', 'Schnell'],
+    ingredients: [
+      { key: 'wraps', name: 'Wraps / Tortillas', qty: 6, unit: 'Stk' },
+      { key: 'hackfleisch', name: 'Hackfleisch', qty: 400, unit: 'g' },
+      { key: 'salsa', name: 'Salsa / Taco-Soße', qty: 150, unit: 'g' },
+      { key: 'mais', name: 'Mais (Dose)', qty: 0.5, unit: 'Dose' },
+      { key: 'avocado', name: 'Avocado', qty: 1, unit: 'Stk' },
+      { key: 'kaese', name: 'Käse (gerieben)', qty: 80, unit: 'g' },
+      { key: 'kreuzkuemmel', name: 'Kreuzkümmel (Cumin)', qty: 1, unit: 'TL' },
+      { key: 'limette', name: 'Limette', qty: 1, unit: 'Stk' }
+    ],
+    steps: [
+      'Hackfleisch krümelig anbraten, mit Kreuzkümmel, Paprikapulver, Salz und Pfeffer würzen und Mais kurz mitgaren.',
+      'Avocado würfeln und mit etwas Limettensaft beträufeln.',
+      'Tortillas kurz in einer trockenen Pfanne erwärmen.',
+      'Mit heißem Hackfleisch, Salsa, Käse und Avocado füllen und sofort servieren.'
+    ]
+  },
+  {
+    id: 'mexikanische-burrito-bowl',
+    title: 'Bunte Burrito-Bowl',
+    subtitle: 'Meal-Prep-Liebling mit Limettenreis, schwarzen Bohnen, Mais & Salsa',
+    emoji: '🥗',
+    gradient: 'linear-gradient(135deg, #2A9D8F 0%, #E9C46A 100%)',
+    timeMin: 20,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegan', 'Vegetarisch', 'Schnell'],
+    ingredients: [
+      { key: 'reis', name: 'Reis', qty: 180, unit: 'g' },
+      { key: 'kidneybohnen', name: 'Bohnen (Dose)', qty: 1, unit: 'Dose' },
+      { key: 'mais', name: 'Mais (Dose)', qty: 0.5, unit: 'Dose' },
+      { key: 'tomaten', name: 'Tomaten', qty: 2, unit: 'Stk' },
+      { key: 'avocado', name: 'Avocado', qty: 1, unit: 'Stk' },
+      { key: 'salsa', name: 'Salsa / Taco-Soße', qty: 4, unit: 'EL' },
+      { key: 'limette', name: 'Limette', qty: 1, unit: 'Stk' },
+      { key: 'koriander', name: 'Koriander', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Reis gar kochen und anschließend mit Limettensaft und gehacktem Koriander vermischen.',
+      'Bohnen und Mais abspülen und kurz mit einer Prise Kreuzkümmel erwärmen.',
+      'Tomaten und Avocado würfeln.',
+      'Alles nebeneinander in zwei Bowls anrichten, mit Salsa toppen und nach Wunsch mit Tortillachips servieren.'
+    ]
+  },
+  {
+    id: 'halloumi-burger',
+    title: 'Knuspriger Halloumi-Burger',
+    subtitle: 'Goldbrauner Grillkäse im Brioche-Bun mit Rucola & Honig-Senf',
+    emoji: '🍔',
+    gradient: 'linear-gradient(135deg, #F4A261 0%, #2D6A4F 100%)',
+    timeMin: 18,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell'],
+    ingredients: [
+      { key: 'burgerbroetchen', name: 'Burgerbrötchen / Buns', qty: 2, unit: 'Stk' },
+      { key: 'halloumi', name: 'Halloumi / Grillkäse', qty: 200, unit: 'g' },
+      { key: 'rucola', name: 'Rucola', qty: 40, unit: 'g' },
+      { key: 'tomaten', name: 'Tomaten', qty: 1, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 0.5, unit: 'Stk' },
+      { key: 'senf', name: 'Senf', qty: 1, unit: 'EL' },
+      { key: 'honig', name: 'Honig', qty: 1, unit: 'TL' },
+      { key: 'mayonnaise', name: 'Mayonnaise / Joghurt', qty: 2, unit: 'EL' }
+    ],
+    steps: [
+      'Mayonnaise, Senf und Honig zu einer schnellen Burgersoße verrühren.',
+      'Halloumi in dicke Scheiben schneiden und in etwas Öl von beiden Seiten 3 Minuten goldbraun braten.',
+      'Burgerbrötchen aufschneiden und auf der Schnittfläche kurz anrösten.',
+      'Buns mit Soße bestreichen, mit Rucola, Tomatenscheiben, Halloumi und feinen Zwiebelringen stapeln.'
+    ]
+  },
+  {
+    id: 'chili-cheese-fries',
+    title: 'Überbackene Chili-Cheese-Fries',
+    subtitle: 'Knusprige Pommes getoppt mit würzigem Chili & geschmolzenem Käse',
+    emoji: '🍟',
+    gradient: 'linear-gradient(135deg, #D62828 0%, #F4A261 100%)',
+    timeMin: 30,
+    servings: 3,
+    difficulty: 'Sehr einfach',
+    tags: ['Herzhaft'],
+    ingredients: [
+      { key: 'pommes', name: 'TK-Pommes / Wedges', qty: 600, unit: 'g' },
+      { key: 'hackfleisch', name: 'Hackfleisch', qty: 250, unit: 'g' },
+      { key: 'kidneybohnen', name: 'Kidneybohnen', qty: 0.5, unit: 'Dose' },
+      { key: 'dosentomaten', name: 'Gehackte Tomaten (Dose)', qty: 0.5, unit: 'Dose' },
+      { key: 'kaese', name: 'Käse (gerieben)', qty: 150, unit: 'g' },
+      { key: 'peperoni_glas', name: 'Peperoni / Jalapeños', qty: 2, unit: 'EL' },
+      { key: 'fruehlingszwiebeln', name: 'Frühlingszwiebeln', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Pommes im Backofen nach Packungsanweisung sehr knusprig backen.',
+      'Inzwischen Hackfleisch krümelig anbraten, mit Tomaten, Bohnen, Salz, Paprika und Kreuzkümmel 10 Minuten dicklich einkochen.',
+      'Pommes auf ein Blech oder in eine Form geben, Chili darüber verteilen, mit Käse und Peperoni bestreuen.',
+      '5 Minuten überbacken, bis der Käse schmilzt, und mit Frühlingszwiebeln servieren.'
+    ]
+  },
+  {
+    id: 'grilled-cheese-sandwich',
+    title: 'Knuspriges Grilled-Cheese-Sandwich',
+    subtitle: 'Außen goldbraun in Butter geröstet, innen herrlich fädenziehend',
+    emoji: '🥪',
+    gradient: 'linear-gradient(135deg, #F6BD60 0%, #E76F51 100%)',
+    timeMin: 10,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell'],
+    ingredients: [
+      { key: 'brot', name: 'Brot / Toast', qty: 4, unit: 'Scheiben' },
+      { key: 'kaese', name: 'Käse (gerieben / Scheiben)', qty: 120, unit: 'g' },
+      { key: 'butter', name: 'Butter', qty: 30, unit: 'g' },
+      { key: 'senf', name: 'Senf', qty: 1, unit: 'TL' }
+    ],
+    steps: [
+      'Brotscheiben innen dünn mit Senf bestreichen und großzügig mit Käse belegen, dann zusammenklappen.',
+      'Die Außenseiten gleichmäßig mit weicher Butter bestreichen.',
+      'In einer Pfanne bei mittlerer Hitze 3–4 Minuten pro Seite mit Deckel langsam goldbraun rösten, bis der Käse vollständig geschmolzen ist.',
+      'Diagonal durchschneiden und sofort heiß genießen.'
+    ]
+  },
+  {
+    id: 'lachs-frischkaese-bagel',
+    title: 'Räucherlachs-Bagel mit Frischkäse',
+    subtitle: 'Wie im Lieblings-Café — mit knackiger Gurke, Dill & Zitrone',
+    emoji: '🥯',
+    gradient: 'linear-gradient(135deg, #F28482 0%, #84A59D 100%)',
+    timeMin: 8,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Schnell', 'Frühstück'],
+    ingredients: [
+      { key: 'bagel', name: 'Bagels', qty: 2, unit: 'Stk' },
+      { key: 'lachs', name: 'Räucherlachs / Lachs', qty: 150, unit: 'g' },
+      { key: 'frischkaese', name: 'Frischkäse', qty: 100, unit: 'g' },
+      { key: 'gurke', name: 'Gurke', qty: 0.25, unit: 'Stk' },
+      { key: 'dill', name: 'Dill', qty: 0.5, unit: 'Bund' },
+      { key: 'zitrone', name: 'Zitrone', qty: 0.5, unit: 'Stk' }
+    ],
+    steps: [
+      'Bagels halbieren und goldbraun toasten.',
+      'Beide Hälften großzügig mit Frischkäse bestreichen.',
+      'Gurke in dünne Scheiben schneiden und zusammen mit Räucherlachs auf die Bagels legen.',
+      'Mit frischem Dill, Zitronensaft und schwarzem Pfeffer vollenden.'
+    ]
+  },
+  {
+    id: 'flammkuchen-ziegenkaese-birne',
+    title: 'Flammkuchen mit Ziegenkäse & Birne',
+    subtitle: 'Süß-herzhafte Kombination mit Honig, Thymian & Walnüssen',
+    emoji: '🍐',
+    gradient: 'linear-gradient(135deg, #DDA15E 0%, #52B788 100%)',
+    timeMin: 20,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell'],
+    ingredients: [
+      { key: 'flammkuchenteig', name: 'Flammkuchenteig', qty: 1, unit: 'Packung' },
+      { key: 'schmand', name: 'Schmand / Crème fraîche', qty: 150, unit: 'g' },
+      { key: 'ziegenkaese', name: 'Ziegenkäse', qty: 150, unit: 'g' },
+      { key: 'birnen', name: 'Birnen', qty: 1, unit: 'Stk' },
+      { key: 'nuesse', name: 'Walnüsse / Nüsse', qty: 40, unit: 'g' },
+      { key: 'honig', name: 'Honig', qty: 1, unit: 'EL' },
+      { key: 'thymian', name: 'Thymian', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Ofen auf 220 °C Ober-/Unterhitze vorheizen. Teig auf einem Blech ausrollen.',
+      'Schmand dünn verstreichen, mit Salz und Pfeffer würzen.',
+      'Birne in dünne Spalten schneiden, mit Ziegenkäsescheiben und grob gehackten Nüssen belegen.',
+      '12–15 Minuten knusprig backen, dann mit Honig beträufeln und mit Thymian bestreuen.'
+    ]
+  },
+  {
+    id: 'hot-dogs-roestzwiebeln',
+    title: 'Dänische Hot Dogs mit Röstzwiebeln',
+    subtitle: 'Schnelles Streetfood mit knackigen Gurken, Ketchup & Senf',
+    emoji: '🌭',
+    gradient: 'linear-gradient(135deg, #E63946 0%, #F4A261 100%)',
+    timeMin: 12,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Herzhaft', 'Schnell'],
+    ingredients: [
+      { key: 'burgerbroetchen', name: 'Hot-Dog-Brötchen / Buns', qty: 4, unit: 'Stk' },
+      { key: 'wiener', name: 'Wiener / Bockwurst', qty: 4, unit: 'Stk' },
+      { key: 'gewuerzgurken', name: 'Gewürzgurken / Cornichons', qty: 4, unit: 'Stk' },
+      { key: 'roestzwiebeln', name: 'Röstzwiebeln', qty: 4, unit: 'EL' },
+      { key: 'ketchup', name: 'Ketchup', qty: 3, unit: 'EL' },
+      { key: 'senf', name: 'Senf', qty: 2, unit: 'EL' },
+      { key: 'mayonnaise', name: 'Mayonnaise / Remoulade', qty: 2, unit: 'EL' }
+    ],
+    steps: [
+      'Würstchen in heißem Wasser 5–6 Minuten erwärmen (nicht kochen) oder in der Pfanne anbraten.',
+      'Brötchen kurz aufbacken und einschneiden, Gewürzgurken in dünne Scheiben schneiden.',
+      'Würstchen einlegen, mit Ketchup, Senf und Remoulade garnieren und reichlich Gurken sowie Röstzwiebeln darauf verteilen.'
+    ]
+  },
+
+  // =========================================================================
+  // Suppen, Salate & Bowls
+  // =========================================================================
+  {
+    id: 'karotten-ingwer-suppe',
+    title: 'Samtige Karotten-Ingwer-Kokossuppe',
+    subtitle: 'Wärmend, leicht scharf & wunderbar cremig',
+    emoji: '🥕',
+    gradient: 'linear-gradient(135deg, #F77F00 0%, #F6BD60 100%)',
+    timeMin: 25,
+    servings: 3,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegan', 'Vegetarisch', 'One-Pot'],
+    ingredients: [
+      { key: 'karotten', name: 'Karotten', qty: 600, unit: 'g' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'ingwer', name: 'Ingwer', qty: 1, unit: 'Stk' },
+      { key: 'kokosmilch', name: 'Kokosmilch', qty: 200, unit: 'ml' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 600, unit: 'ml' },
+      { key: 'orange', name: 'Orangen', qty: 1, unit: 'Stk' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 1, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Karotten, Zwiebel und Ingwer schälen und grob würfeln.',
+      'In etwas Öl 4 Minuten anschwitzen, dann mit Gemüsebrühe ablöschen und 15 Minuten weich kochen.',
+      'Kokosmilch und frisch gepressten Orangensaft zugeben und sehr fein pürieren.',
+      'Mit Salz, Pfeffer und optional Kürbiskernen oder Koriander servieren.'
+    ]
+  },
+  {
+    id: 'brokkoli-kaese-suppe',
+    title: 'Cremige Brokkoli-Käse-Suppe',
+    subtitle: 'Seelenwärmer mit zartem Brokkoli & geschmolzenem Käse',
+    emoji: '🥦',
+    gradient: 'linear-gradient(135deg, #2D6A4F 0%, #F4A261 100%)',
+    timeMin: 20,
+    servings: 3,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Low-Carb', 'One-Pot'],
+    ingredients: [
+      { key: 'brokkoli', name: 'Brokkoli', qty: 1, unit: 'Stk' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'knoblauch', name: 'Knoblauch', qty: 1, unit: 'Zehen' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 600, unit: 'ml' },
+      { key: 'sahne', name: 'Sahne', qty: 150, unit: 'ml' },
+      { key: 'kaese', name: 'Käse (gerieben)', qty: 120, unit: 'g' },
+      { key: 'butter', name: 'Butter', qty: 15, unit: 'g' }
+    ],
+    steps: [
+      'Brokkoli in Röschen teilen (Strunk mitwürfeln), Zwiebel und Knoblauch hacken.',
+      'Zwiebel und Knoblauch in Butter andünsten, Brokkoli und Brühe zugeben und 10 Minuten weich köcheln.',
+      'Sahne angießen, fein pürieren und den geriebenen Käse bei schwacher Hitze darin schmelzen lassen.',
+      'Mit Muskat, Salz und Pfeffer abschmecken und nach Wunsch mit geröstetem Brot servieren.'
+    ]
+  },
+  {
+    id: 'klassischer-kartoffelsalat',
+    title: 'Klassischer Kartoffelsalat',
+    subtitle: 'Saftiger Süddeutscher Kartoffelsalat mit Brühe, Gurke & Schnittlauch',
+    emoji: '🥔',
+    gradient: 'linear-gradient(135deg, #E9C46A 0%, #52B788 100%)',
+    timeMin: 30,
+    servings: 4,
+    difficulty: 'Einfach',
+    tags: ['Vegan', 'Vegetarisch'],
+    ingredients: [
+      { key: 'kartoffeln', name: 'Kartoffeln', qty: 800, unit: 'g' },
+      { key: 'zwiebeln', name: 'Zwiebeln', qty: 1, unit: 'Stk' },
+      { key: 'gurke', name: 'Gurke', qty: 0.5, unit: 'Stk' },
+      { key: 'gemuesebruehe', name: 'Gemüsebrühe', qty: 200, unit: 'ml' },
+      { key: 'essig', name: 'Essig', qty: 3, unit: 'EL' },
+      { key: 'senf', name: 'Senf', qty: 1, unit: 'EL' },
+      { key: 'olivenoel', name: 'Olivenöl / Speiseöl', qty: 4, unit: 'EL', staple: true },
+      { key: 'schnittlauch', name: 'Schnittlauch', qty: 0.5, unit: 'Bund' }
+    ],
+    steps: [
+      'Festkochende Kartoffeln mit Schale ca. 20 Minuten gar kochen, noch warm pellen und in feine Scheiben schneiden.',
+      'Fein gewürfelte Zwiebel mit heißer Gemüsebrühe, Essig, Senf, Salz und Pfeffer vermengen und über die warmen Kartoffeln gießen.',
+      '10 Minuten durchziehen lassen, dann Öl und dünne Gurkenscheiben vorsichtig unterheben.',
+      'Mit frischem Schnittlauch bestreuen und lauwarm oder kalt genießen.'
+    ]
+  },
+  {
+    id: 'wassermelonen-feta-salat',
+    title: 'Wassermelonen-Feta-Salat mit Minze',
+    subtitle: 'Erfrischender Sommersalat — süß, salzig & in 10 Minuten fertig',
+    emoji: '🍉',
+    gradient: 'linear-gradient(135deg, #FF595E 0%, #52B788 100%)',
+    timeMin: 10,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Low-Carb'],
+    ingredients: [
+      { key: 'wassermelone', name: 'Wassermelone', qty: 0.25, unit: 'Stk' },
+      { key: 'feta', name: 'Feta', qty: 150, unit: 'g' },
+      { key: 'gurke', name: 'Gurke', qty: 0.5, unit: 'Stk' },
+      { key: 'minze', name: 'Minze', qty: 0.5, unit: 'Bund' },
+      { key: 'limette', name: 'Limette', qty: 1, unit: 'Stk' },
+      { key: 'olivenoel', name: 'Olivenöl', qty: 2, unit: 'EL', staple: true }
+    ],
+    steps: [
+      'Wassermelone und Gurke in mundgerechte Würfel schneiden.',
+      'Feta grob darüber bröseln und frische Minzblätter fein zupfen.',
+      'Mit Limettensaft, gutem Olivenöl und frisch gemahlenem Pfeffer beträufeln und sofort kühl servieren.'
+    ]
+  },
+  {
+    id: 'mediterraner-nudelsalat',
+    title: 'Mediterraner Pesto-Nudelsalat',
+    subtitle: 'Mit Kirschtomaten, Mozzarella, Oliven & frischem Rucola',
+    emoji: '🥗',
+    gradient: 'linear-gradient(135deg, #52B788 0%, #E63946 100%)',
+    timeMin: 20,
+    servings: 4,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Pasta'],
+    ingredients: [
+      { key: 'nudeln', name: 'Nudeln / Pasta', qty: 300, unit: 'g' },
+      { key: 'pesto', name: 'Pesto', qty: 4, unit: 'EL' },
+      { key: 'tomaten', name: 'Tomaten', qty: 4, unit: 'Stk' },
+      { key: 'mozzarella', name: 'Mozzarella', qty: 1, unit: 'Packung' },
+      { key: 'oliven', name: 'Oliven', qty: 60, unit: 'g' },
+      { key: 'rucola', name: 'Rucola', qty: 80, unit: 'g' },
+      { key: 'essig', name: 'Balsamico / Essig', qty: 1, unit: 'EL' }
+    ],
+    steps: [
+      'Nudeln bissfest kochen, abgießen und kurz abkühlen lassen.',
+      'Noch lauwarm mit Pesto und Balsamico vermengen.',
+      'Gewürfelte Tomaten, Mozzarella und Oliven unterheben, mit Salz und Pfeffer abschmecken.',
+      'Kurz vor dem Servieren den frischen Rucola locker untermischen.'
+    ]
+  },
+
+  // =========================================================================
+  // Frühstück, Backen & Desserts
+  // =========================================================================
+  {
+    id: 'klassisches-tiramisu',
+    title: 'Original Italienisches Tiramisu',
+    subtitle: 'Luftige Mascarpone-Creme auf Espresso-Löffelbiskuit mit Kakao',
+    emoji: '☕',
+    gradient: 'linear-gradient(135deg, #6C584C 0%, #DDA15E 100%)',
+    timeMin: 20,
+    servings: 4,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch', 'Süß'],
+    ingredients: [
+      { key: 'mascarpone', name: 'Mascarpone', qty: 250, unit: 'g' },
+      { key: 'loeffelbiskuit', name: 'Löffelbiskuit', qty: 200, unit: 'g' },
+      { key: 'espresso', name: 'Espresso / Kaffee', qty: 150, unit: 'ml' },
+      { key: 'eier', name: 'Eier', qty: 2, unit: 'Stk' },
+      { key: 'zucker', name: 'Zucker', qty: 60, unit: 'g' },
+      { key: 'kakaopulver', name: 'Backkakao', qty: 2, unit: 'EL' }
+    ],
+    steps: [
+      'Starken Espresso brühen und vollständig abkühlen lassen.',
+      'Eier trennen. Eigelb mit Zucker cremig-hell aufschlagen, dann Mascarpone glatt unterrühren. Eiweiß steif schlagen und vorsichtig unterheben.',
+      'Löffelbiskuits kurz in den Espresso tauchen und abwechselnd mit der Mascarpone-Creme in eine Form schichten.',
+      'Mindestens 3 Stunden (besser über Nacht) kaltstellen und vor dem Servieren dick mit Backkakao bestäuben.'
+    ]
+  },
+  {
+    id: 'griessbrei-kirschen',
+    title: 'Cremiger Grießbrei mit heißen Kirschen',
+    subtitle: 'Samtiges Wohlfühldessert mit Vanille, Zimt & fruchtigen Sauerkirschen',
+    emoji: '🍒',
+    gradient: 'linear-gradient(135deg, #9B2226 0%, #F6BD60 100%)',
+    timeMin: 15,
+    servings: 2,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Süß'],
+    ingredients: [
+      { key: 'milch', name: 'Milch', qty: 500, unit: 'ml' },
+      { key: 'polenta', name: 'Weichweizengrieß / Polenta', qty: 65, unit: 'g' },
+      { key: 'zucker', name: 'Zucker', qty: 2, unit: 'EL' },
+      { key: 'butter', name: 'Butter', qty: 15, unit: 'g' },
+      { key: 'vanille', name: 'Vanilleextrakt', qty: 1, unit: 'TL' },
+      { key: 'kirschen', name: 'Kirschen / Sauerkirschen', qty: 0.5, unit: 'Glas' },
+      { key: 'speisestaerke', name: 'Speisestärke', qty: 1, unit: 'TL' }
+    ],
+    steps: [
+      'Milch mit Zucker, Vanille und einer Prise Salz aufkochen.',
+      'Grieß unter ständigem Rühren einrieseln lassen, Hitze reduzieren und 4–5 Minuten cremig ausquellen lassen. Butter unterrühren.',
+      'Kirschen samt etwas Saft in einem kleinen Topf erhitzen und mit in kaltem Wasser angerührter Speisestärke kurz binden.',
+      'Warmen Grießbrei mit den heißen Kirschen und nach Wunsch Zimt servieren.'
+    ]
+  },
+  {
+    id: 'saftiges-bananenbrot',
+    title: 'Saftiges Schoko-Nuss-Bananenbrot',
+    subtitle: 'Perfekte Rettung für reife Bananen — aromatisch & herrlich locker',
+    emoji: '🍌',
+    gradient: 'linear-gradient(135deg, #DDA15E 0%, #6C584C 100%)',
+    timeMin: 50,
+    servings: 6,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Süß', 'Frühstück'],
+    ingredients: [
+      { key: 'bananen', name: 'Bananen', qty: 3, unit: 'Stk' },
+      { key: 'mehl', name: 'Mehl', qty: 220, unit: 'g' },
+      { key: 'eier', name: 'Eier', qty: 2, unit: 'Stk' },
+      { key: 'butter', name: 'Butter', qty: 80, unit: 'g' },
+      { key: 'zucker', name: 'Zucker', qty: 80, unit: 'g' },
+      { key: 'backpulver', name: 'Backpulver', qty: 2, unit: 'TL' },
+      { key: 'zimt', name: 'Zimt', qty: 1, unit: 'TL' },
+      { key: 'schokolade', name: 'Schokolade', qty: 80, unit: 'g' },
+      { key: 'nuesse', name: 'Nüsse / Walnüsse', qty: 50, unit: 'g' }
+    ],
+    steps: [
+      'Backofen auf 180 °C Ober-/Unterhitze vorheizen und eine Kastenform auslegen.',
+      'Reife Bananen mit einer Gabel zerdrücken und mit geschmolzener Butter, Zucker und Eiern verrühren.',
+      'Mehl, Backpulver, Zimt und eine Prise Salz kurz unterrühren, dann gehackte Schokolade und Nüsse unterheben.',
+      'Teig in die Form füllen und ca. 40–45 Minuten backen (Stäbchenprobe machen).'
+    ]
+  },
+  {
+    id: 'blaetterteig-zimtschnecken',
+    title: 'Blitz-Zimtschnecken aus Blätterteig',
+    subtitle: 'In 20 Minuten knusprig & duftend aus dem Ofen',
+    emoji: '🥐',
+    gradient: 'linear-gradient(135deg, #BC6C25 0%, #F6BD60 100%)',
+    timeMin: 20,
+    servings: 4,
+    difficulty: 'Sehr einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Süß'],
+    ingredients: [
+      { key: 'blaetterteig', name: 'Blätterteig', qty: 1, unit: 'Packung' },
+      { key: 'butter', name: 'Butter', qty: 40, unit: 'g' },
+      { key: 'zucker', name: 'Zucker', qty: 4, unit: 'EL' },
+      { key: 'zimt', name: 'Zimt', qty: 2, unit: 'TL' },
+      { key: 'puderzucker', name: 'Puderzucker', qty: 3, unit: 'EL' }
+    ],
+    steps: [
+      'Backofen auf 200 °C Ober-/Unterhitze vorheizen.',
+      'Blätterteig ausrollen, mit geschmolzener Butter bestreichen und gleichmäßig mit Zimt und Zucker bestreuen.',
+      'Von der langen Seite eng aufrollen, in ca. 10–12 Scheiben schneiden und auf ein Backblech legen.',
+      '14–16 Minuten goldbraun backen und nach Belieben mit etwas Puderzucker-Guss beträufeln.'
+    ]
+  },
+  {
+    id: 'panna-cotta-beeren',
+    title: 'Vanille-Panna-Cotta mit Beerensoße',
+    subtitle: 'Seidiges italienisches Sahnedessert mit fruchtigem Beerenkompott',
+    emoji: '🍮',
+    gradient: 'linear-gradient(135deg, #F28482 0%, #9D4EDD 100%)',
+    timeMin: 15,
+    servings: 4,
+    difficulty: 'Einfach',
+    tags: ['Vegetarisch', 'Schnell', 'Süß'],
+    ingredients: [
+      { key: 'sahne', name: 'Sahne', qty: 400, unit: 'ml' },
+      { key: 'zucker', name: 'Zucker', qty: 50, unit: 'g' },
+      { key: 'vanille', name: 'Vanilleextrakt / Schote', qty: 1, unit: 'TL' },
+      { key: 'gelatine', name: 'Gelatine / Agar-Agar', qty: 1, unit: 'Packung' },
+      { key: 'beeren', name: 'Beeren', qty: 250, unit: 'g' },
+      { key: 'zitrone', name: 'Zitrone', qty: 0.5, unit: 'Stk' }
+    ],
+    steps: [
+      'Sahne mit Zucker und Vanille aufkochen und 5 Minuten leise köcheln lassen.',
+      'Nach Packungsanweisung Gelatine (vom Herd genommen) oder Agar-Agar (2 Min. sprudelnd) vollständig in der Sahne auflösen.',
+      'In 4 Gläser füllen und mindestens 3 Stunden kühl fest werden lassen.',
+      'Beeren mit 1 EL Zucker und etwas Zitronensaft 5 Minuten einkochen, abkühlen lassen und auf die Panna Cotta geben.'
     ]
   }
 ];
