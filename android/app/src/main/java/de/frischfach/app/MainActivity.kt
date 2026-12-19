@@ -73,7 +73,27 @@ class MainActivity : AppCompatActivity() {
         pendingSaveContent = ""
     }
 
+    companion object {
+        private const val PREFS_NAME = "frischfach_persistent_state"
+        private const val KEY_STATE_JSON = "state_v1_json"
+    }
+
     inner class FrischFachBridge {
+        @JavascriptInterface
+        fun loadState(): String {
+            return getSharedPreferences(PREFS_NAME, MODE_PRIVATE)
+                .getString(KEY_STATE_JSON, "") ?: ""
+        }
+
+        @JavascriptInterface
+        fun syncState(jsonContent: String) {
+            if (jsonContent.isBlank()) return
+            getSharedPreferences(PREFS_NAME, MODE_PRIVATE)
+                .edit()
+                .putString(KEY_STATE_JSON, jsonContent)
+                .apply()
+        }
+
         @JavascriptInterface
         fun exportJson(filename: String, jsonContent: String) {
             runOnUiThread {

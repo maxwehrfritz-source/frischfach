@@ -114,7 +114,23 @@
       raw = localStorage.getItem(STORAGE_KEY);
     } catch (err) {
       console.warn('localStorage nicht verfügbar:', err);
-      return createEmptyState();
+    }
+
+    // Fallback: Falls WebView-localStorage geleert wurde, automatisch aus nativem Android-Speicher wiederherstellen
+    if (!raw && window.FrischFachAndroid && typeof window.FrischFachAndroid.loadState === 'function') {
+      try {
+        const nativeRaw = window.FrischFachAndroid.loadState();
+        if (nativeRaw && typeof nativeRaw === 'string' && nativeRaw.trim().startsWith('{')) {
+          raw = nativeRaw;
+          try {
+            localStorage.setItem(STORAGE_KEY, raw);
+          } catch {
+            // Ignorieren, falls localStorage gesperrt ist
+          }
+        }
+      } catch (err) {
+        console.warn('Nativer Android-Speicher konnte nicht gelesen werden:', err);
+      }
     }
 
     if (!raw) {
@@ -124,7 +140,16 @@
     try {
       const parsed = JSON.parse(raw);
       if (parsed && typeof parsed === 'object') {
-        return normalizeLoadedState(parsed);
+        const normalized = normalizeLoadedState(parsed);
+        // Bestehenden Stand direkt im nativen Android-Speicher spiegeln (ohne bestehende Daten zu verändern)
+        if (window.FrischFachAndroid && typeof window.FrischFachAndroid.syncState === 'function') {
+          try {
+            window.FrischFachAndroid.syncState(JSON.stringify(normalized));
+          } catch {
+            // Ignorieren
+          }
+        }
+        return normalized;
       }
     } catch (err) {
       console.warn('Konnte gespeicherten Zustand nicht parsen; erstelle Sicherungskopie:', err);
@@ -138,10 +163,18 @@
   }
 
   function saveState(nextState = state) {
+    const serialized = JSON.stringify(nextState);
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(nextState));
+      localStorage.setItem(STORAGE_KEY, serialized);
     } catch (err) {
       console.warn('Speichern fehlgeschlagen:', err);
+    }
+    if (window.FrischFachAndroid && typeof window.FrischFachAndroid.syncState === 'function') {
+      try {
+        window.FrischFachAndroid.syncState(serialized);
+      } catch (err) {
+        console.warn('Nativer Android-Sync fehlgeschlagen:', err);
+      }
     }
   }
 
@@ -1835,15 +1868,7 @@
           if (!Array.isArray(parsed.pantry) || !Array.isArray(parsed.shopping)) {
             throw new Error('Ungültiges Format');
           }
-          state = {
-            pantry: parsed.pantry,
-            shopping: parsed.shopping,
-            customRecipes: Array.isArray(parsed.customRecipes) ? parsed.customRecipes : [],
-            settings: {
-              autoTransfer: parsed.settings?.autoTransfer !== false,
-              expiringFirst: parsed.settings?.expiringFirst !== false
-            }
-          };
+          state = normalizeLoadedState(parsed);
           saveState();
           closeSettings();
           renderAll();

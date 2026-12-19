@@ -26,19 +26,35 @@ jobs:
           mkdir -p android/app/src/main/assets/www
           cp index.html styles.css app.js ingredients.js recipes.js manifest.json sw.js apple-touch-icon.png icon-192.png icon-512.png android/app/src/main/assets/www/
 
+      - name: Decode Persistent Signing Keystore
+        if: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/frischfach-release.p12"
+          echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/frischfach-release.p12" >> "$GITHUB_ENV"
+
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
 
-      - name: Build Debug APK
+      - name: Build Signed Release APK
         working-directory: android
-        run: gradle assembleDebug --no-daemon
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: gradle assembleRelease --no-daemon
+
+      - name: Clean Up Keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/frischfach-release.p12"
 
       - name: Rename APK
         run: |
           mkdir -p dist
-          cp android/app/build/outputs/apk/debug/app-debug.apk dist/FrischFach.apk
+          cp android/app/build/outputs/apk/release/app-release.apk dist/FrischFach.apk
           ls -lh dist/FrischFach.apk
 
       - name: Upload FrischFach.apk Artifact

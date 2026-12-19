@@ -54,7 +54,11 @@ for (const recipe of data.RECIPES) {
   }
 }
 
-// Prüfe auch app.js auf gültige JS-Syntax
-new vm.Script(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), { filename: 'app.js' });
+// Prüfe auch app.js auf gültige JS-Syntax und unveränderten STORAGE_KEY (Update-Sicherheit)
+const appCode = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
+new vm.Script(appCode, { filename: 'app.js' });
+if (!appCode.includes("const STORAGE_KEY = 'frischfach_state_v1'")) {
+  throw new Error('STORAGE_KEY in app.js darf für Update-Sicherheit nicht geändert werden!');
+}
 
 console.log(`OK: ${data.CATALOG.length} Zutaten und ${data.RECIPES.length} Rezepte erfolgreich validiert.`);
